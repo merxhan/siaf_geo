@@ -3,7 +3,7 @@
 Archivos para mejorar la presencia en Google y en las respuestas de IA, y para conseguir
 más citas en Goiânia, Goiás.
 
-Sitio: https://drricardobittar.com.br/ · Última revisión: 29/11/2026
+Sitio: https://drricardobittar.com.br/ · Última revisión: 30/11/2026
 
 ## Datos oficiales del cliente
 
@@ -24,7 +24,7 @@ Usar exactamente estos datos en el sitio, los perfiles y los directorios.
 | Tipo de atención | Somente particular |
 | Mapa | https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8 |
 | Instagram oficial | https://www.instagram.com/dr.ricardobittar |
-| Doctoralia | https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania |
+| Doctoralia | https://www.doctoralia.com.br/perfil/ricardo-bittar |
 
 ## Archivos
 
@@ -63,6 +63,10 @@ Los cambios de HTML y de hosting están en la sección 3 del plan.
 
 - Mantener el `@id` `https://drricardobittar.com.br/#organization` para el médico.
 - Marcar en JSON-LD solo contenido visible en la página.
+- Cada `FAQPage` reproduce literalmente todos los títulos en forma de pregunta de su
+  página y su respuesta completa. Quedan fuera las cifras destacadas, los pies de figura
+  y los avisos anteriores a la primera pregunta (sí están en `llms-full.txt`). Si cambia
+  el texto de una página, actualizar su `FAQPage` y `llms-full.txt`.
 - Al hospital se le atribuyen solo nombre y dirección, no la web, el logo ni el teléfono
   del médico.
 - Publicidad médica (Res. CFM 2.336/2023): identificar con nombre, "médico", CRM y RQE;

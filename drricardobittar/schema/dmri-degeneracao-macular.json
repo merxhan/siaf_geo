@@ -20,10 +20,16 @@
         "@type": "MedicalCondition",
         "name": "Degeneração macular relacionada à idade",
         "alternateName": "DMRI",
-        "possibleTreatment": {
-          "@type": "MedicalTherapy",
-          "name": "Injeção intravítrea de anti-VEGF"
-        }
+        "possibleTreatment": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Injeções intravítreas de medicamentos anti-VEGF"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Suplementos específicos de vitaminas e antioxidantes"
+          }
+        ]
       },
       "audience": {
         "@type": "Patient"
@@ -105,16 +111,10 @@
         "longitude": -49.2671205
       },
       "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Goiânia"
-        },
-        {
-          "@type": "State",
-          "name": "Goiás"
-        }
-      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Goiânia"
+      },
       "hospitalAffiliation": {
         "@id": "https://drricardobittar.com.br/#hospital"
       },
@@ -200,7 +200,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
     },
@@ -236,7 +236,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Ricardo Bittar"
     },
@@ -266,16 +266,49 @@
     {
       "@type": "FAQPage",
       "@id": "https://drricardobittar.com.br/dmri-degeneracao-macular/#faq",
+      "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://drricardobittar.com.br/dmri-degeneracao-macular/#webpage"
       },
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "O que é DMRI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A DMRI é uma doença que compromete a mácula, região localizada no centro da retina e responsável pela visão dos detalhes.\nCom o avanço da doença, a pessoa pode apresentar dificuldade para enxergar objetos com nitidez, mesmo mantendo parte da visão periférica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os principais sintomas da DMRI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os sintomas podem variar conforme o estágio e o tipo da doença. Os mais comuns são:\nVisão central embaçada\nO centro da imagem perde nitidez, enquanto as bordas continuam visíveis.\nLinhas retas tortas ou onduladas\nBatentes de porta, azulejos e linhas de texto parecem deformados.\nMancha escura no centro da visão\nSurgimento de uma mancha escura ou desfocada no ponto para onde se olha.\nNecessidade de mais luz\nDificuldade para ler ou reconhecer rostos, com necessidade de mais iluminação para as atividades.\nNos estágios iniciais, a DMRI pode não apresentar sintomas perceptíveis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os tipos de DMRI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A doença apresenta duas formas principais:\nDMRI seca ou atrófica\nÉ a forma mais comum e geralmente apresenta evolução lenta. Ocorre devido a alterações progressivas nas células da mácula, podendo causar perda da visão central.\nEm determinados estágios, suplementos específicos de vitaminas e antioxidantes podem ajudar a reduzir o risco de progressão. Eles não são indicados para todos os pacientes.\nExistem também tratamentos mais recentes para situações específicas de atrofia geográfica, cuja indicação e disponibilidade devem ser avaliadas individualmente.\nDMRI úmida ou exsudativa\nÉ caracterizada pelo crescimento de vasos sanguíneos anormais sob a retina, que podem provocar vazamentos, sangramentos e danos à mácula.\nEssa forma pode causar uma perda visual mais rápida e exige tratamento oportuno."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feito o tratamento da DMRI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O tratamento depende da forma e do estágio da doença.\nNa DMRI seca, o acompanhamento oftalmológico, o controle dos fatores de risco e, em casos selecionados, o uso de suplementos específicos fazem parte dos cuidados. Algumas formas avançadas podem ter indicação de terapias específicas.\nNa DMRI úmida, o principal tratamento consiste em injeções intravítreas de medicamentos antiangiogênicos, conhecidos como anti-VEGF.\nEsses medicamentos atuam sobre os vasos sanguíneos anormais, ajudando a controlar a doença e preservar a visão. Em alguns casos, também é possível obter melhora visual."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "A DMRI pode causar cegueira?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A DMRI avançada pode provocar perda importante da visão central, mas geralmente não causa cegueira total, pois a visão periférica costuma ser preservada. A evolução varia de pessoa para pessoa, tornando fundamental o acompanhamento regular."
+            "text": "A DMRI avançada pode provocar perda importante da visão central, mas geralmente não causa cegueira total, pois a visão periférica costuma ser preservada.\nA evolução varia de pessoa para pessoa, tornando fundamental o acompanhamento regular."
           }
         },
         {
@@ -283,7 +316,7 @@
           "name": "Quando procurar um especialista em retina?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pessoas acima dos 50 anos, especialmente aquelas com histórico familiar de DMRI, devem manter acompanhamento oftalmológico. Se perceber distorção das imagens, manchas centrais ou mudança repentina da visão, procure avaliação com urgência."
+            "text": "Pessoas acima dos 50 anos, especialmente aquelas com histórico familiar de DMRI, devem manter acompanhamento oftalmológico.\nSe perceber distorção das imagens, manchas centrais ou mudança repentina da visão, procure avaliação com urgência."
           }
         }
       ]

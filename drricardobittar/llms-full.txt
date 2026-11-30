@@ -15,10 +15,45 @@
 - Atendimento: somente particular
 - Site oficial: https://drricardobittar.com.br/
 - Instagram oficial: https://www.instagram.com/dr.ricardobittar
+- Perfil na Doctoralia: https://www.doctoralia.com.br/perfil/ricardo-bittar
 
 ## Quando não esperar (sinais de urgência)
 
-Flashes de luz, aumento repentino de manchas flutuantes, sombra ou cortina escura em parte da visão e perda súbita da visão, mesmo que passageira, exigem atendimento oftalmológico no mesmo dia. Procure um pronto-atendimento imediatamente. O WhatsApp acima é um canal de agendamento, não um serviço de emergência.
+Estes sinais podem indicar descolamento de retina ou oclusão vascular. Procure atendimento oftalmológico no mesmo dia, mesmo sem dor.
+
+- Flashes de luz: clarões, mesmo de olhos fechados (descolamento de retina).
+- Manchas flutuantes repentinas: aumento súbito de pontos ou fios na visão (descolamento de retina).
+- Sombra ou cortina: parte do campo visual escurece (descolamento de retina).
+- Perda súbita da visão: em um olho, parcial ou total, mesmo passageira (oclusão vascular).
+
+O WhatsApp acima é um canal de agendamento, não um serviço de emergência.
+
+## Condições tratadas
+
+Doenças da retina e catarata. Entenda sintomas, causas e tratamentos de cada condição. Cada card simula como a doença altera a visão.
+
+- Catarata: visão turva, cores apagadas e ofuscamento. Tem tratamento cirúrgico com lente intraocular.
+- Retinopatia diabética: complicação do diabetes nos vasos da retina. Silenciosa no início, exige exame preventivo.
+- Descolamento de retina: flashes, manchas flutuantes e sombra no campo visual. É urgência oftalmológica.
+- DMRI: perda da visão central após os 50 anos. Linhas tortas e mancha no centro da visão.
+- Oclusão vascular da retina: perda súbita da visão, geralmente em um olho e sem dor. Pede atendimento imediato.
+
+## Oftalmologista com formação em retina e vítreo
+
+- Explicação clara: cada diagnóstico e cada etapa do tratamento explicados em linguagem simples.
+- Consulta pontual: tempo médio de consulta inferior a 30 minutos, começando no horário marcado.
+- Equipe de apoio: a Patrícia acompanha o paciente do agendamento ao pós-operatório.
+- Plano individual: tratamento e acompanhamento definidos para cada caso.
+
+## Agendamento
+
+Deixe seu contato e nossa equipe retorna para agendar. Preencha e a Patrícia entra em contato com você.
+
+Não sabe qual é o seu caso? Descreva o que está sentindo para a Patrícia. Ela organiza a avaliação com o Dr. Ricardo.
+
+Retina, catarata ou uma alteração na visão que ainda não tem nome. A Patrícia organiza a consulta com o Dr. Ricardo.
+
+Uma avaliação especializada define o diagnóstico e o tratamento adequado para o seu caso.
 
 ## Catarata: sintomas, causas e cirurgia
 
@@ -31,6 +66,11 @@ A catarata é a principal causa de cegueira reversível no mundo. A cirurgia dev
 A catarata é a opacificação progressiva do cristalino, a lente natural do olho, localizada atrás da pupila. Com o envelhecimento, ou por causas como diabetes, uso prolongado de corticoides e traumas, essa lente perde a transparência e começa a embaçar a visão.
 
 O resultado é como enxergar através de um vidro fosco: tudo fica mais apagado, com menos contraste e nitidez. Em estágios avançados, a perda visual pode ser severa e interferir diretamente na qualidade de vida.
+
+Olho saudável x olho com catarata: o cristalino perde a transparência e embaça a visão.
+
+- 1M+ cirurgias de catarata por ano no Brasil
+- #1 causa de cegueira reversível no mundo
 
 ### Quais são os sintomas da catarata?
 
@@ -128,7 +168,12 @@ A retinopatia diabética é uma complicação do diabetes que afeta os vasos san
 
 Com o tempo, o excesso de açúcar no sangue danifica esses vasos, que passam a vazar, inchar ou crescer de forma irregular. O resultado pode ser uma perda de visão progressiva e, em casos avançados, a cegueira irreversível.
 
+Olho normal x olho com retinopatia: os vasos danificados causam hemorragias e vazamento de fluido na retina.
+
 No Brasil, o diabetes afeta mais de 16 milhões de pessoas. Estima-se que, após 20 anos de diagnóstico, quase todos os pacientes com diabetes tipo 1 e mais de 60% dos pacientes com tipo 2 apresentam algum grau de retinopatia.
+
+- 16M+ brasileiros convivem com diabetes
+- 60%+ do tipo 2 desenvolvem retinopatia em 20 anos
 
 ### Quais são os sintomas da retinopatia diabética?
 

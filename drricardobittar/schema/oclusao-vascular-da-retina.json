@@ -19,11 +19,20 @@
       "about": {
         "@type": "MedicalCondition",
         "name": "Oclusão vascular da retina",
-        "alternateName": "Retinal vascular occlusion",
-        "possibleTreatment": {
-          "@type": "MedicalTherapy",
-          "name": "Injeção intravítrea de anti-VEGF; corticosteroide intravítreo; laser"
-        }
+        "possibleTreatment": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Aplicações intravítreas de medicamentos anti-VEGF"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Medicamentos corticosteroides"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Tratamento a laser"
+          }
+        ]
       },
       "audience": {
         "@type": "Patient"
@@ -105,16 +114,10 @@
         "longitude": -49.2671205
       },
       "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Goiânia"
-        },
-        {
-          "@type": "State",
-          "name": "Goiás"
-        }
-      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Goiânia"
+      },
       "hospitalAffiliation": {
         "@id": "https://drricardobittar.com.br/#hospital"
       },
@@ -200,7 +203,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
     },
@@ -236,7 +239,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Ricardo Bittar"
     },
@@ -266,16 +269,49 @@
     {
       "@type": "FAQPage",
       "@id": "https://drricardobittar.com.br/oclusao-vascular-da-retina/#faq",
+      "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://drricardobittar.com.br/oclusao-vascular-da-retina/#webpage"
       },
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "O que é oclusão vascular da retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A condição acontece quando uma artéria ou veia da retina sofre uma obstrução, comprometendo o fornecimento ou a drenagem de sangue.\nA retina precisa de uma circulação sanguínea adequada para funcionar corretamente. Quando ocorre uma obstrução nos vasos sanguíneos, as células da retina podem sofrer danos, prejudicando a capacidade de enxergar.\nExistem três apresentações principais: oclusão arterial, oclusão venosa e oclusão vascular mista."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os sintomas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O principal sintoma é a alteração repentina da visão, geralmente em apenas um dos olhos. Outros sinais podem incluir:\nVisão embaçada ou escurecida\nA imagem fica turva e mais escura no olho afetado.\nMancha ou falha no campo visual\nUma parte do campo de visão desaparece ou fica escura.\nPerda súbita da visão\nPerda parcial ou total da visão, de forma repentina.\nDificuldade para enxergar detalhes\nA visão central perde definição, sinal de edema na mácula.\nEm muitos casos, a perda visual acontece sem dor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os tipos de oclusão vascular da retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oclusão arterial da retina\nOcorre quando uma artéria responsável por levar sangue à retina é obstruída.\nÉ uma condição grave que pode provocar perda visual intensa e irreversível em pouco tempo.\nA oclusão arterial deve ser tratada como uma emergência médica, inclusive pela possível associação com problemas cardiovasculares e risco de AVC.\nOclusão venosa da retina\nAcontece quando há dificuldade na drenagem do sangue pelas veias da retina. Pode ser dividida em:\n- Oclusão da veia central da retina\n- Oclusão de ramo da veia retiniana\nEssas alterações podem provocar sangramentos e edema macular, que é o acúmulo de líquido na região central da retina.\nOclusão vascular mista\nÉ uma condição menos frequente, caracterizada pelo comprometimento simultâneo da circulação arterial e venosa da retina.\nO tratamento depende da extensão da obstrução e das alterações identificadas durante a avaliação oftalmológica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feito o tratamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O tratamento varia conforme o tipo de oclusão.\nNos casos de oclusão arterial, a prioridade é o atendimento médico emergencial, com investigação da causa e avaliação de possíveis eventos vasculares associados.\nNa oclusão venosa, quando existe edema macular, podem ser indicadas aplicações intravítreas de medicamentos anti-VEGF. Em situações específicas, também podem ser utilizados medicamentos corticosteroides e tratamento a laser.\nO acompanhamento é importante para controlar complicações e avaliar a recuperação visual.\nNas oclusões mistas, o tratamento é individualizado conforme as condições da retina."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "A visão pode voltar ao normal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A recuperação depende do tipo de oclusão, da gravidade, do tempo de evolução e da presença de complicações. Alguns pacientes com oclusão venosa apresentam melhora significativa com o tratamento. Já nas oclusões arteriais, a possibilidade de recuperação visual costuma ser mais limitada."
+            "text": "A recuperação depende do tipo de oclusão, da gravidade, do tempo de evolução e da presença de complicações.\nAlguns pacientes com oclusão venosa apresentam melhora significativa com o tratamento. Já nas oclusões arteriais, a possibilidade de recuperação visual costuma ser mais limitada."
           }
         },
         {
@@ -283,7 +319,7 @@
           "name": "Quando procurar um especialista em retina?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Diante de perda súbita da visão, mesmo parcial ou passageira, procure atendimento de urgência. Pessoas com pressão alta, diabetes, colesterol elevado ou glaucoma têm risco maior de oclusão vascular e devem manter acompanhamento oftalmológico regular."
+            "text": "Diante de perda súbita da visão, mesmo parcial ou passageira, procure atendimento de urgência.\nPessoas com pressão alta, diabetes, colesterol elevado ou glaucoma têm risco maior de oclusão vascular e devem manter acompanhamento oftalmológico regular."
           }
         }
       ]

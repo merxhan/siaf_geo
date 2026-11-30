@@ -19,11 +19,16 @@
       "about": {
         "@type": "MedicalCondition",
         "name": "Descolamento de retina",
-        "alternateName": "Retinal detachment",
-        "possibleTreatment": {
-          "@type": "MedicalTherapy",
-          "name": "Vitrectomia via pars plana; retinopexia"
-        }
+        "possibleTreatment": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Vitrectomia via pars plana"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Laser para proteger as áreas de ruptura da retina"
+          }
+        ]
       },
       "audience": {
         "@type": "Patient"
@@ -105,16 +110,10 @@
         "longitude": -49.2671205
       },
       "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Goiânia"
-        },
-        {
-          "@type": "State",
-          "name": "Goiás"
-        }
-      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Goiânia"
+      },
       "hospitalAffiliation": {
         "@id": "https://drricardobittar.com.br/#hospital"
       },
@@ -200,7 +199,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
     },
@@ -236,7 +235,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Ricardo Bittar"
     },
@@ -266,16 +265,49 @@
     {
       "@type": "FAQPage",
       "@id": "https://drricardobittar.com.br/descolamento-de-retina/#faq",
+      "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://drricardobittar.com.br/descolamento-de-retina/#webpage"
       },
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "O que é descolamento de retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A retina é uma fina camada de tecido nervoso localizada no fundo do olho. Sua função é captar as imagens e enviar informações ao cérebro, permitindo que enxerguemos.\nO descolamento acontece quando a retina se separa da camada que lhe fornece suporte e nutrição, comprometendo seu funcionamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os sintomas do descolamento de retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os principais sinais de alerta incluem:\nManchas ou pontos flutuantes\nSurgimento repentino de manchas ou pontos flutuantes na visão.\nFlashes de luz\nClarões luminosos, mesmo com os olhos fechados.\nSombra ou cortina escura\nSensação de sombra ou cortina escura em parte do campo visual.\nPerda de visão\nPerda repentina ou progressiva da visão.\nAtenção: o descolamento de retina geralmente não provoca dor. Se perceber algum desses sintomas, procure atendimento oftalmológico imediatamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os tipos de descolamento de retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Existem três tipos principais:\nDescolamento regmatogênico\nÉ o mais comum. Ocorre quando surge um rasgo na retina, permitindo a passagem de líquido para baixo dela e provocando seu descolamento. Pode estar relacionado a alterações naturais do olho, fragilidades da retina ou traumas.\nDescolamento tracional\nAcontece quando tecidos anormais exercem uma força de tração sobre a retina. É mais frequente em pacientes com retinopatia diabética avançada e outras doenças vasculares da retina.\nDescolamento seroso ou exsudativo\nOcorre pelo acúmulo de líquido sob a retina, sem a presença de rasgos. Pode estar associado a processos inflamatórios, como as uveítes, e a outras doenças oculares ou sistêmicas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feito o tratamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O tratamento depende do tipo de descolamento e da gravidade do caso.\nNos casos regmatogênicos, geralmente é necessária cirurgia. Uma das principais técnicas é a vitrectomia via pars plana, procedimento que permite tratar o descolamento e, quando indicado, utilizar laser para proteger as áreas de ruptura da retina.\nOutras técnicas cirúrgicas também podem ser utilizadas, conforme as características de cada paciente.\nNo descolamento tracional, a vitrectomia pode ser indicada quando há comprometimento importante da retina ou da visão.\nJá no descolamento seroso, o tratamento é direcionado à doença responsável pelo acúmulo de líquido, podendo envolver medicamentos ou outras abordagens específicas."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Descolamento de retina tem cura?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Muitos casos podem ser tratados com sucesso, especialmente quando diagnosticados precocemente. A recuperação da visão depende de fatores como o tempo de evolução, a extensão do descolamento e o comprometimento da mácula, região responsável pela visão central. Por isso, o diagnóstico rápido faz diferença."
+            "text": "Muitos casos podem ser tratados com sucesso, especialmente quando diagnosticados precocemente. A recuperação da visão depende de fatores como o tempo de evolução, a extensão do descolamento e o comprometimento da mácula, região responsável pela visão central.\nPor isso, o diagnóstico rápido faz diferença."
           }
         },
         {
@@ -283,7 +315,7 @@
           "name": "Quando procurar um especialista em retina?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ao perceber flashes luminosos, aumento repentino de manchas flutuantes, sombras ou perda de visão, procure atendimento oftalmológico de urgência. O diagnóstico e o tratamento adequados são fundamentais para evitar complicações."
+            "text": "Ao perceber flashes luminosos, aumento repentino de manchas flutuantes, sombras ou perda de visão, procure atendimento oftalmológico de urgência.\nO diagnóstico e o tratamento adequados são fundamentais para evitar complicações."
           }
         }
       ]

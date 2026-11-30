@@ -19,11 +19,20 @@
       "about": {
         "@type": "MedicalCondition",
         "name": "Retinopatia diabética",
-        "alternateName": "Diabetic retinopathy",
-        "possibleTreatment": {
-          "@type": "MedicalTherapy",
-          "name": "Injeção intravítrea de anti-VEGF; fotocoagulação a laser; vitrectomia"
-        }
+        "possibleTreatment": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Injeções intravítreas de anti-VEGF"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Fotocoagulação a laser"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Vitrectomia"
+          }
+        ]
       },
       "audience": {
         "@type": "Patient"
@@ -105,16 +114,10 @@
         "longitude": -49.2671205
       },
       "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Goiânia"
-        },
-        {
-          "@type": "State",
-          "name": "Goiás"
-        }
-      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Goiânia"
+      },
       "hospitalAffiliation": {
         "@id": "https://drricardobittar.com.br/#hospital"
       },
@@ -200,7 +203,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
     },
@@ -236,7 +239,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Ricardo Bittar"
     },
@@ -266,10 +269,59 @@
     {
       "@type": "FAQPage",
       "@id": "https://drricardobittar.com.br/retinopatia-diabetica/#faq",
+      "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://drricardobittar.com.br/retinopatia-diabetica/#webpage"
       },
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é retinopatia diabética?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A retinopatia diabética é uma complicação do diabetes que afeta os vasos sanguíneos da retina, a camada que reveste o fundo do olho e capta as imagens enviadas ao cérebro.\nCom o tempo, o excesso de açúcar no sangue danifica esses vasos, que passam a vazar, inchar ou crescer de forma irregular. O resultado pode ser uma perda de visão progressiva e, em casos avançados, a cegueira irreversível.\nNo Brasil, o diabetes afeta mais de 16 milhões de pessoas. Estima-se que, após 20 anos de diagnóstico, quase todos os pacientes com diabetes tipo 1 e mais de 60% dos pacientes com tipo 2 apresentam algum grau de retinopatia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os sintomas da retinopatia diabética?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muitos pacientes procuram o consultório porque um familiar percebeu algo diferente. Os sinais mais comuns, com uma simulação de como cada um altera a visão:\nVisão embaçada ou turva\nAs coisas parecem fora de foco mesmo com óculos. Letras e rostos ficam borrados.\nMoscas volantes ou manchas\nPontos, fios ou sombras flutuando no campo visual, que acompanham o movimento dos olhos.\nDificuldade de enxergar à noite\nPiora da visão noturna, com sensibilidade à luz e dificuldade de adaptação ao escuro.\nManchas no centro da visão\nUm ponto cego no meio do que se olha, sinal de comprometimento da mácula.\nCores apagadas\nA percepção de cores fica menos vívida, tons semelhantes se confundem e o contraste diminui.\nNenhum sintoma (fase inicial)\nA doença não dói e não embaça no começo. Por isso o exame preventivo é necessário mesmo sem queixa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são as fases da retinopatia diabética?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retinopatia não proliferativa\nFase inicial e intermediária. Surgem microaneurismas, pequenas hemorragias e áreas de vazamento nos vasos da retina. É classificada como leve, moderada ou grave.\nRetinopatia proliferativa\nFase avançada. A retina, com circulação deficiente, estimula o crescimento de vasos anormais e frágeis, que podem sangrar dentro do olho e provocar descolamento de retina tracional.\nEdema macular diabético\nAcúmulo de líquido na mácula, região responsável pela visão central. Pode ocorrer em qualquer fase e é a principal causa de perda de visão em pacientes com diabetes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem tem mais risco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "- Pessoas com diabetes há mais tempo\n- Glicemia mal controlada\n- Pressão alta e colesterol elevado\n- Doença renal associada ao diabetes\n- Gestantes com diabetes"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feito o diagnóstico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O diagnóstico é feito pelo mapeamento de retina, exame de fundo de olho com a pupila dilatada. Conforme o caso, o oftalmologista pode solicitar exames de imagem complementares, como a tomografia de coerência óptica (OCT), que mede o edema da mácula, e a angiografia, que avalia a circulação da retina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feito o tratamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O tratamento depende da fase da doença e sempre inclui o controle do diabetes, da pressão arterial e do colesterol, em conjunto com o médico clínico ou endocrinologista.\n- Injeções intravítreas de anti-VEGF: principal tratamento do edema macular diabético. Reduzem o vazamento dos vasos e ajudam a preservar a visão.\n- Fotocoagulação a laser: indicada em casos selecionados, especialmente na retinopatia proliferativa, para reduzir o estímulo à formação de vasos anormais.\n- Vitrectomia: cirurgia indicada para hemorragias que não se resolvem e para o descolamento de retina tracional."
+          }
+        },
         {
           "@type": "Question",
           "name": "De quanto em quanto tempo quem tem diabetes deve examinar a retina?",

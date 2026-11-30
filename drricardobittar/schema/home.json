@@ -50,16 +50,10 @@
         "longitude": -49.2671205
       },
       "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Goiânia"
-        },
-        {
-          "@type": "State",
-          "name": "Goiás"
-        }
-      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Goiânia"
+      },
       "hospitalAffiliation": {
         "@id": "https://drricardobittar.com.br/#hospital"
       },
@@ -145,7 +139,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
     },
@@ -181,7 +175,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Ricardo Bittar"
     },
@@ -236,8 +230,9 @@
     {
       "@type": "FAQPage",
       "@id": "https://drricardobittar.com.br/#faq",
+      "inLanguage": "pt-BR",
       "isPartOf": {
-        "@id": "https://drricardobittar.com.br/#website"
+        "@id": "https://drricardobittar.com.br/#webpage"
       },
       "mainEntity": [
         {

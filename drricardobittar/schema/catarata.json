@@ -19,7 +19,6 @@
       "about": {
         "@type": "MedicalCondition",
         "name": "Catarata",
-        "alternateName": "Catarata senil",
         "possibleTreatment": {
           "@type": "MedicalTherapy",
           "name": "Facoemulsificação com implante de lente intraocular"
@@ -105,16 +104,10 @@
         "longitude": -49.2671205
       },
       "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Goiânia"
-        },
-        {
-          "@type": "State",
-          "name": "Goiás"
-        }
-      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Goiânia"
+      },
       "hospitalAffiliation": {
         "@id": "https://drricardobittar.com.br/#hospital"
       },
@@ -200,7 +193,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
     },
@@ -236,7 +229,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/dr.ricardobittar",
-        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+        "https://www.doctoralia.com.br/perfil/ricardo-bittar"
       ],
       "alternateName": "Ricardo Bittar"
     },
@@ -266,10 +259,51 @@
     {
       "@type": "FAQPage",
       "@id": "https://drricardobittar.com.br/catarata/#faq",
+      "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://drricardobittar.com.br/catarata/#webpage"
       },
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é catarata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A catarata é a opacificação progressiva do cristalino, a lente natural do olho, localizada atrás da pupila. Com o envelhecimento, ou por causas como diabetes, uso prolongado de corticoides e traumas, essa lente perde a transparência e começa a embaçar a visão.\nO resultado é como enxergar através de um vidro fosco: tudo fica mais apagado, com menos contraste e nitidez. Em estágios avançados, a perda visual pode ser severa e interferir diretamente na qualidade de vida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os sintomas da catarata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com frequência, são os filhos e netos que percebem primeiro, antes do próprio paciente. Os sinais mais comuns, com uma simulação de como cada um altera a visão:\nVisão turva ou “nublada”\nSensação de névoa na frente dos olhos, mesmo de dia. Rostos e letras ficam borrados sem motivo aparente.\nSensibilidade à luz\nDificuldade de tolerar luz solar ou faróis à noite, com halos ao redor das fontes de luz.\nCores apagadas ou amareladas\nTons antes vívidos parecem desbotados, envelhecidos ou com tom amarelado.\nVisão dupla em um dos olhos\nImagens duplicadas ou sobrepostas, mesmo com o outro olho fechado.\nDificuldade para ver de longe\nEnxerga bem de perto, mas não reconhece rostos à distância e confunde objetos.\nTroca frequente de óculos sem melhora\nA receita muda com frequência e os óculos novos não resolvem: a catarata altera a refração do olho.\nTeste simples: peça para a pessoa ler algo na televisão, num outdoor ou numa fachada que ela conseguiria ler sem dificuldade se não houvesse problema de visão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que causa a catarata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A causa mais comum é o envelhecimento natural do cristalino, por isso a catarata é mais frequente a partir dos 60 anos. Outros fatores aceleram o processo:\n- Diabetes\n- Uso prolongado de corticoides, em colírio ou por via oral\n- Traumas oculares\n- Exposição solar intensa sem proteção\n- Tabagismo\n- Cirurgias oculares prévias ou inflamações intraoculares, como as uveítes\nExiste também a catarata congênita, presente desde o nascimento, que exige avaliação precoce."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feito o tratamento da catarata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O tratamento da catarata é cirúrgico. Colírios, vitaminas ou óculos novos não revertem a opacificação do cristalino.\nA técnica mais utilizada é a facoemulsificação: por uma incisão de poucos milímetros, o cristalino opaco é fragmentado por ultrassom e aspirado. Em seguida, é implantada uma lente intraocular que assume a função da lente natural.\nLente monofocal\nCorrige a visão para uma distância, geralmente longe. Óculos costumam ser necessários para perto.\nLente tórica\nCorrige também o astigmatismo, reduzindo a dependência de óculos.\nLentes multifocais e de foco estendido\nPermitem enxergar em mais de uma distância, como longe, intermediário e perto. A indicação depende do exame e da rotina de cada paciente.\nA escolha da lente é feita a partir da biometria ocular e da conversa sobre as atividades do paciente. A cirurgia é feita com anestesia local, sem internação, e cada olho é operado em um momento diferente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é a recuperação da cirurgia de catarata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na maioria dos casos, o paciente volta a enxergar com nitidez já nos primeiros dias após o procedimento. No pós-operatório:\n- Uso de colírios conforme a prescrição médica\n- Evitar coçar ou pressionar o olho\n- Evitar esforço físico intenso no período orientado pelo médico\n- Comparecer às consultas de revisão"
+          }
+        },
         {
           "@type": "Question",
           "name": "Catarata tem cura?",
