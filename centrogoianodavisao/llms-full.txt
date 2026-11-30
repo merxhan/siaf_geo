@@ -22,7 +22,7 @@
 ## Atendimento
 
 - **Particular e convênios:** no momento o atendimento é particular. Os credenciamentos com convênios estão em andamento; consulte a equipe sobre a situação atual.
-- **Adultos e crianças:** consultas de rotina para crianças a partir de 7 anos e para adultos que precisam acompanhar uma condição ocular.
+- **Adultos e crianças:** consultas de rotina para crianças a partir de 7 anos e atendimento a adultos que precisam acompanhar uma condição ocular.
 - **Sem horário marcado:** a clínica atende sem agendamento quando há médico disponível no momento. Para não esperar, recomenda-se agendar antes.
 - **Urgências oftalmológicas:** atendidas de segunda a sexta-feira, das 8h às 18h. Não há atendimento 24 horas. Fale com a equipe pelo WhatsApp ou telefone antes de vir.
 - **Na consulta:** na clínica o paciente faz a consulta, os exames de consultório e conversa com o médico sobre os próximos passos.
@@ -68,15 +68,15 @@ Cirurgias e exames complementares indicados pelos médicos da clínica são real
 
 ## Corpo clínico
 
-- **Dr. Alexandre Nogueira Santos** — CRM-GO 8812, RQE 7730 — catarata, retina e vítreo
-- **Dr. Ricardo Henrique Goulart Bittar** — CRM-GO 14978, RQE 10399 — catarata, retina e vítreo
-- **Dr. Hugo Soares de A. P. Farias** — CRM-GO 25705, RQE 20282 — catarata, retina e vítreo
-- **Dr. Carlos Antonio Rosa Filho** — CRM-GO 23555, RQE 19770 — catarata, retina e vítreo
-- **Dra. Izabela Aguiar de Faria** — CRM-GO 23827, RQE 18446 — retina e vítreo, uveítes e catarata
-- **Dra. Nathalia Cruvinel M. Carneiro** — CRM-GO 20921, RQE 16738 — catarata, retina e vítreo
-- **Dra. Suzane Cristina de Lima Filgueira** — CRM-GO 29842, RQE 19926 — retina clínica e cirúrgica, catarata
-- **Dra. Anne Moura Almeida** — médica, CRM-GO 30735
-- **Dra. Luanna Lemos Arruda** — CRM-GO 26599, RQE 19693 — catarata, glaucoma e plástica ocular
+- **Dr. Alexandre Nogueira Santos** — CRM 8812, RQE 7730 — catarata, retina e vítreo
+- **Dr. Ricardo Henrique Goulart Bittar** — CRM 14978, RQE 10399 — catarata, retina e vítreo
+- **Dr. Hugo Soares de A. P. Farias** — CRM 25705, RQE 20282 — catarata, retina e vítreo
+- **Dr. Carlos Antonio Rosa Filho** — CRM 23555, RQE 19770 — catarata, retina e vítreo
+- **Dra. Izabela Aguiar de Faria** — CRM 23827, RQE 18446 — retina e vítreo, uveítes e catarata
+- **Dra. Nathalia Cruvinel M. Carneiro** — CRM 20921, RQE 16738 — catarata, retina e vítreo
+- **Dra. Suzane Cristina de Lima Filgueira** — CRM 29842, RQE 19926 — retina clínica e cirúrgica, catarata
+- **Dra. Anne Moura Almeida** — CRM 30735 — córnea, catarata e cirurgia refrativa
+- **Dra. Luanna Lemos Arruda** — CRM 26599, RQE 19693 — catarata, glaucoma e plástica ocular
 
 ## Localização, estacionamento e região atendida
 

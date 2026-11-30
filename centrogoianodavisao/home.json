@@ -9,6 +9,10 @@
       "inLanguage": "pt-BR",
       "publisher": {
         "@id": "https://centrogoianodavisao.com.br/#organization"
+      },
+      "copyrightYear": 2026,
+      "copyrightHolder": {
+        "@id": "https://centrogoianodavisao.com.br/#organization"
       }
     },
     {
@@ -18,7 +22,6 @@
       "name": "Centro Goiano da Visão | Oftalmologista em Goiânia",
       "description": "Clínica oftalmológica no Setor Central de Goiânia, no Edifício Clínico Jacob Facuri. Consultas, exames de consultório e corpo clínico em catarata, retina, córnea, glaucoma e mais. Agende pelo WhatsApp.",
       "inLanguage": "pt-BR",
-      "dateModified": "2026-11-23",
       "isPartOf": {
         "@id": "https://centrogoianodavisao.com.br/#website"
       },
@@ -30,7 +33,81 @@
       },
       "mainEntity": {
         "@id": "https://centrogoianodavisao.com.br/#organization"
+      },
+      "hasPart": {
+        "@id": "https://centrogoianodavisao.com.br/#faq"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://centrogoianodavisao.com.br/#faq",
+      "url": "https://centrogoianodavisao.com.br/#duvidas",
+      "name": "Perguntas sobre o atendimento",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://centrogoianodavisao.com.br/#webpage"
+      },
+      "about": {
+        "@id": "https://centrogoianodavisao.com.br/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como faço para agendar uma consulta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pelo WhatsApp ou pelo telefone (62) 93618-0791. A equipe informa os horários disponíveis e o profissional indicado para o seu caso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso ir sem agendamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atendemos sem horário marcado quando há médico disponível no momento. Para não esperar, recomendamos agendar antes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A clínica aceita convênio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No momento o atendimento é particular. Os credenciamentos com convênios estão em andamento; consulte a equipe sobre a situação atual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês atendem crianças?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Consultas de rotina para crianças a partir de 7 anos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E em caso de urgência?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atendemos urgências oftalmológicas de segunda a sexta-feira, das 8h às 18h. Não há atendimento 24 horas. Fale com a equipe pelo WhatsApp ou telefone antes de vir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fica a clínica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rua 08, nº 646, 1º andar, Edifício Clínico Jacob Facuri, Setor Central, Goiânia–GO, CEP 74013-030."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tem estacionamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A clínica fica na Rua 08, no Setor Central, região com boa oferta de estacionamentos nas proximidades. Se preferir, nossa equipe pode orientar sobre como chegar pelo WhatsApp."
+          }
+        }
+      ]
     },
     {
       "@type": "ImageObject",
@@ -55,15 +132,38 @@
       "name": "Centro Goiano da Visão",
       "url": "https://centrogoianodavisao.com.br/",
       "description": "Clínica oftalmológica no Edifício Clínico Jacob Facuri, no Setor Central de Goiânia. Consultas e exames de consultório, com corpo clínico em catarata, retina e vítreo, córnea, glaucoma, cirurgia refrativa, uveítes e plástica ocular. Agendamento pelo WhatsApp ou telefone.",
-      "disambiguatingDescription": "Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Atendimento particular, de segunda a sexta-feira, das 8h às 18h, sem atendimento 24 horas. Cirurgias e exames complementares indicados pelos médicos da clínica são realizados em outro hospital oftalmológico.",
+      "disambiguatingDescription": "Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Atendimento particular, com credenciamento com convênios em andamento. Consultas de rotina para crianças a partir dos 7 anos e atendimento a adultos que precisam acompanhar uma condição ocular. Funciona de segunda a sexta-feira, das 8h às 18h, inclusive para urgências oftalmológicas, sem atendimento 24 horas. Sem horário marcado, o atendimento depende da disponibilidade de médico no momento. Região com boa oferta de estacionamentos nas proximidades. Cirurgias e exames complementares indicados pelos médicos da clínica são realizados em outro hospital oftalmológico: catarata, cirurgia refrativa, vitrectomia, pterígio, correção de pálpebras, glaucoma e injeções intravítreas.",
       "logo": {
         "@id": "https://centrogoianodavisao.com.br/#logo"
       },
       "image": [
-        "https://centrogoianodavisao.com.br/_next/static/immutable/media/hero.2yso7g-xg9dbj.webp",
-        "https://centrogoianodavisao.com.br/_next/static/immutable/media/recepcao.19k1u957zgqtg.webp",
-        "https://centrogoianodavisao.com.br/_next/static/immutable/media/consultorio.198bzm44zce22.webp",
-        "https://centrogoianodavisao.com.br/_next/static/immutable/media/sala-de-espera.380xzpfwjoa9i.webp"
+        {
+          "@id": "https://centrogoianodavisao.com.br/#primaryimage"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://centrogoianodavisao.com.br/_next/static/immutable/media/consultorio.198bzm44zce22.webp",
+          "contentUrl": "https://centrogoianodavisao.com.br/_next/static/immutable/media/consultorio.198bzm44zce22.webp",
+          "width": 2000,
+          "height": 1500,
+          "caption": "Consultório da clínica com equipamentos de exame oftalmológico e mesa de atendimento"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://centrogoianodavisao.com.br/_next/static/immutable/media/sala-de-espera.380xzpfwjoa9i.webp",
+          "contentUrl": "https://centrogoianodavisao.com.br/_next/static/immutable/media/sala-de-espera.380xzpfwjoa9i.webp",
+          "width": 900,
+          "height": 1600,
+          "caption": "Sala de espera com cadeiras estofadas, painel de madeira e janela ampla"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://centrogoianodavisao.com.br/_next/static/immutable/media/sala-de-espera-2.37zkkqa-c4sfm.webp",
+          "contentUrl": "https://centrogoianodavisao.com.br/_next/static/immutable/media/sala-de-espera-2.37zkkqa-c4sfm.webp",
+          "width": 900,
+          "height": 1600,
+          "caption": "Outro ângulo da sala de espera, com iluminação embutida no teto"
+        }
       ],
       "foundingDate": "2026-04-15",
       "telephone": "+5562936180791",
@@ -221,15 +321,48 @@
       ],
       "knowsAbout": [
         "Oftalmologia",
-        "Catarata",
-        "Retina e vítreo",
-        "Córnea",
-        "Glaucoma",
-        "Cirurgia refrativa",
-        "Uveítes",
-        "Plástica ocular"
+        {
+          "@type": "Thing",
+          "name": "Catarata",
+          "description": "Avaliação e acompanhamento da perda de transparência do cristalino."
+        },
+        {
+          "@type": "Thing",
+          "name": "Retina e vítreo",
+          "description": "Diagnóstico e acompanhamento de alterações no fundo do olho."
+        },
+        {
+          "@type": "Thing",
+          "name": "Córnea",
+          "description": "Cuidado com a camada transparente da frente do olho."
+        },
+        {
+          "@type": "Thing",
+          "name": "Glaucoma",
+          "description": "Controle da pressão ocular e acompanhamento do nervo óptico."
+        },
+        {
+          "@type": "Thing",
+          "name": "Cirurgia refrativa",
+          "description": "Avaliação para correção de miopia, hipermetropia e astigmatismo."
+        },
+        {
+          "@type": "Thing",
+          "name": "Uveítes",
+          "description": "Investigação e tratamento de inflamações internas do olho."
+        },
+        {
+          "@type": "Thing",
+          "name": "Plástica ocular",
+          "description": "Pálpebras e região ao redor dos olhos."
+        }
       ],
       "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "name": "Consulta oftalmológica",
+          "description": "Consultas de rotina para crianças a partir dos 7 anos e atendimento a adultos que precisam acompanhar uma condição ocular."
+        },
         {
           "@type": "MedicalTest",
           "name": "Avaliação da acuidade visual"
@@ -275,7 +408,6 @@
         "@type": "ContactPoint",
         "telephone": "+5562936180791",
         "contactType": "appointments",
-        "areaServed": "BR",
         "availableLanguage": "pt-BR",
         "url": "https://wa.me/5562936180791?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20para%20agendar%20uma%20consulta%20no%20Centro%20Goiano%20da%20Vis%C3%A3o."
       },
@@ -337,7 +469,7 @@
       "@id": "https://centrogoianodavisao.com.br/#alexandre-nogueira-santos",
       "name": "Alexandre Nogueira Santos",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Médico Oftalmologista",
+      "jobTitle": "Médico",
       "url": "https://centrogoianodavisao.com.br/#alexandre-nogueira-santos",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/alexandre-nogueira-santos.0rbkbqb77n9lk.webp",
       "knowsAbout": [
@@ -347,7 +479,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "8812"
         },
         {
@@ -359,7 +491,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "8812"
         },
         {
@@ -377,7 +509,7 @@
       "@id": "https://centrogoianodavisao.com.br/#ricardo-henrique-goulart-bittar",
       "name": "Ricardo Henrique Goulart Bittar",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Médico Oftalmologista",
+      "jobTitle": "Médico",
       "url": "https://centrogoianodavisao.com.br/#ricardo-henrique-goulart-bittar",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/ricardo-henrique-goulart-bittar.0harx88k2zvgr.webp",
       "knowsAbout": [
@@ -387,7 +519,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "14978"
         },
         {
@@ -399,7 +531,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "14978"
         },
         {
@@ -417,7 +549,7 @@
       "@id": "https://centrogoianodavisao.com.br/#hugo-soares-de-a-p-farias",
       "name": "Hugo Soares de A. P. Farias",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Médico Oftalmologista",
+      "jobTitle": "Médico",
       "url": "https://centrogoianodavisao.com.br/#hugo-soares-de-a-p-farias",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/hugo-soares-farias.22gq26kwhudzs.webp",
       "knowsAbout": [
@@ -427,7 +559,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "25705"
         },
         {
@@ -439,7 +571,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "25705"
         },
         {
@@ -457,7 +589,7 @@
       "@id": "https://centrogoianodavisao.com.br/#carlos-antonio-rosa-filho",
       "name": "Carlos Antonio Rosa Filho",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Médico Oftalmologista",
+      "jobTitle": "Médico",
       "url": "https://centrogoianodavisao.com.br/#carlos-antonio-rosa-filho",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/carlos-antonio-rosa-filho.3mgpv8sv8kkbn.webp",
       "knowsAbout": [
@@ -467,7 +599,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "23555"
         },
         {
@@ -479,7 +611,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "23555"
         },
         {
@@ -497,7 +629,7 @@
       "@id": "https://centrogoianodavisao.com.br/#izabela-aguiar-de-faria",
       "name": "Izabela Aguiar de Faria",
       "honorificPrefix": "Dra.",
-      "jobTitle": "Médica Oftalmologista",
+      "jobTitle": "Médica",
       "url": "https://centrogoianodavisao.com.br/#izabela-aguiar-de-faria",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/izabela-aguiar-de-faria.3ncgolw3nc05n.webp",
       "knowsAbout": [
@@ -508,7 +640,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "23827"
         },
         {
@@ -520,7 +652,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "23827"
         },
         {
@@ -538,7 +670,7 @@
       "@id": "https://centrogoianodavisao.com.br/#nathalia-cruvinel-m-carneiro",
       "name": "Nathalia Cruvinel M. Carneiro",
       "honorificPrefix": "Dra.",
-      "jobTitle": "Médica Oftalmologista",
+      "jobTitle": "Médica",
       "url": "https://centrogoianodavisao.com.br/#nathalia-cruvinel-m-carneiro",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/nathalia-cruvinel-carneiro.1i3tp9b_ivpyj.webp",
       "knowsAbout": [
@@ -548,7 +680,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "20921"
         },
         {
@@ -560,7 +692,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "20921"
         },
         {
@@ -578,7 +710,7 @@
       "@id": "https://centrogoianodavisao.com.br/#suzane-cristina-de-lima-filgueira",
       "name": "Suzane Cristina de Lima Filgueira",
       "honorificPrefix": "Dra.",
-      "jobTitle": "Médica Oftalmologista",
+      "jobTitle": "Médica",
       "url": "https://centrogoianodavisao.com.br/#suzane-cristina-de-lima-filgueira",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/suzane-cristina-de-lima-filgueira.38wdxopsk6j5v.webp",
       "knowsAbout": [
@@ -588,7 +720,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "29842"
         },
         {
@@ -600,7 +732,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "29842"
         },
         {
@@ -621,17 +753,22 @@
       "jobTitle": "Médica",
       "url": "https://centrogoianodavisao.com.br/#anne-moura-almeida",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/anne-moura-almeida.0i8zckf7si7t2.webp",
+      "knowsAbout": [
+        "Córnea",
+        "Catarata",
+        "Cirurgia refrativa"
+      ],
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "30735"
         }
       ],
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "30735"
         }
       ],
@@ -644,7 +781,7 @@
       "@id": "https://centrogoianodavisao.com.br/#luanna-lemos-arruda",
       "name": "Luanna Lemos Arruda",
       "honorificPrefix": "Dra.",
-      "jobTitle": "Médica Oftalmologista",
+      "jobTitle": "Médica",
       "url": "https://centrogoianodavisao.com.br/#luanna-lemos-arruda",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/luanna-lemos-arruda.3u2oi4ejkhoth.webp",
       "knowsAbout": [
@@ -655,7 +792,7 @@
       "identifier": [
         {
           "@type": "PropertyValue",
-          "propertyID": "CRM-GO",
+          "propertyID": "CRM",
           "value": "26599"
         },
         {
@@ -667,7 +804,7 @@
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "CRM-GO",
+          "credentialCategory": "CRM",
           "identifier": "26599"
         },
         {
