@@ -1,0 +1,278 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "IndividualPhysician",
+      "@id": "https://drricardobittar.com.br/#organization",
+      "name": "Dr. Ricardo Bittar",
+      "description": "Dr. Ricardo Henrique Goulart Bittar, médico oftalmologista (CRM-GO 14978 · RQE 10399) em Goiânia, com especialização em Retina Clínica e Cirúrgica pela Santa Casa de Belo Horizonte. Atua em catarata, retina e vítreo no Hospital de Olhos de Goiânia.",
+      "url": "https://drricardobittar.com.br/",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://drricardobittar.com.br/#portrait",
+        "url": "https://drricardobittar.com.br/assets/ricardo-portrait.webp",
+        "width": 860,
+        "height": 1302,
+        "caption": "Dr. Ricardo Bittar, médico oftalmologista em Goiânia"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://drricardobittar.com.br/assets/ricardo-logo.png",
+        "width": 768,
+        "height": 120
+      },
+      "telephone": "+55-62-99108-3303",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-GO",
+          "value": "14978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "RQE",
+          "value": "10399"
+        }
+      ],
+      "medicalSpecialty": "https://schema.org/Ophthalmology",
+      "occupationalCategory": "Médico oftalmologista",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Dr. Ismerino Soares de Carvalho, 251, Setor Aeroporto",
+        "addressLocality": "Goiânia",
+        "addressRegion": "GO",
+        "postalCode": "74075-040",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -16.674992,
+        "longitude": -49.2671205
+      },
+      "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Goiânia"
+        },
+        {
+          "@type": "State",
+          "name": "Goiás"
+        }
+      ],
+      "hospitalAffiliation": {
+        "@id": "https://drricardobittar.com.br/#hospital"
+      },
+      "practicesAt": {
+        "@id": "https://drricardobittar.com.br/#hospital"
+      },
+      "employee": {
+        "@id": "https://drricardobittar.com.br/#person"
+      },
+      "knowsAbout": [
+        "Catarata",
+        "Retinopatia diabética",
+        "Descolamento de retina",
+        "Degeneração macular relacionada à idade (DMRI)",
+        "Oclusão vascular da retina",
+        "Retina e vítreo"
+      ],
+      "availableService": [
+        {
+          "@type": "SurgicalProcedure",
+          "name": "Cirurgia de catarata (facoemulsificação com implante de lente intraocular)",
+          "url": "https://drricardobittar.com.br/catarata/",
+          "description": "Cirurgia de catarata com anestesia local, sem internação, com implante de lente intraocular."
+        },
+        {
+          "@type": "SurgicalProcedure",
+          "name": "Vitrectomia via pars plana",
+          "url": "https://drricardobittar.com.br/descolamento-de-retina/",
+          "description": "Cirurgia vitreorretiniana indicada em casos de descolamento de retina e de retinopatia diabética."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Injeção intravítrea de anti-VEGF",
+          "url": "https://drricardobittar.com.br/dmri-degeneracao-macular/",
+          "description": "Tratamento da DMRI úmida e do edema macular na retinopatia diabética e na oclusão venosa da retina."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Fotocoagulação a laser na retina",
+          "url": "https://drricardobittar.com.br/retinopatia-diabetica/",
+          "description": "Tratamento a laser indicado em casos selecionados de doenças da retina."
+        },
+        {
+          "@type": "DiagnosticProcedure",
+          "name": "Mapeamento de retina",
+          "url": "https://drricardobittar.com.br/",
+          "description": "Exame do fundo do olho com a pupila dilatada para avaliar toda a retina."
+        },
+        {
+          "@type": "DiagnosticProcedure",
+          "name": "Tomografia de coerência óptica (OCT)",
+          "url": "https://drricardobittar.com.br/retinopatia-diabetica/",
+          "description": "Exame de imagem que avalia as camadas da retina e mede o edema da mácula."
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "agendamento",
+        "telephone": "+55-62-99108-3303",
+        "url": "https://wa.me/5562991083303",
+        "areaServed": "BR",
+        "availableLanguage": "pt-BR",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "potentialAction": {
+        "@type": "ScheduleAction",
+        "name": "Agendar consulta pelo WhatsApp",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/5562991083303"
+        }
+      },
+      "sameAs": [
+        "https://www.instagram.com/dr.ricardobittar",
+        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+      ],
+      "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://drricardobittar.com.br/#person",
+      "name": "Ricardo Henrique Goulart Bittar",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Médico oftalmologista",
+      "description": "Dr. Ricardo Henrique Goulart Bittar, médico oftalmologista (CRM-GO 14978 · RQE 10399) em Goiânia, com especialização em Retina Clínica e Cirúrgica pela Santa Casa de Belo Horizonte. Atua em catarata, retina e vítreo no Hospital de Olhos de Goiânia.",
+      "url": "https://drricardobittar.com.br/",
+      "image": {
+        "@id": "https://drricardobittar.com.br/#portrait"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-GO",
+          "value": "14978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "RQE",
+          "value": "10399"
+        }
+      ],
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Santa Casa de Belo Horizonte"
+      },
+      "affiliation": {
+        "@id": "https://drricardobittar.com.br/#hospital"
+      },
+      "sameAs": [
+        "https://www.instagram.com/dr.ricardobittar",
+        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+      ],
+      "alternateName": "Ricardo Bittar"
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://drricardobittar.com.br/#hospital",
+      "name": "Hospital de Olhos de Goiânia",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Dr. Ismerino Soares de Carvalho, 251, Setor Aeroporto",
+        "addressLocality": "Goiânia",
+        "addressRegion": "GO",
+        "postalCode": "74075-040",
+        "addressCountry": "BR"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://drricardobittar.com.br/#website",
+      "url": "https://drricardobittar.com.br/",
+      "name": "Dr. Ricardo Bittar",
+      "alternateName": "Dr. Ricardo Bittar · Oftalmologista em Goiânia",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://drricardobittar.com.br/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://drricardobittar.com.br/#webpage",
+      "url": "https://drricardobittar.com.br/",
+      "name": "Oftalmologista em Goiânia · Retina e Catarata | Dr. Ricardo Bittar",
+      "description": "Dr. Ricardo Bittar, oftalmologista em Goiânia especialista em retina e vítreo: catarata, retinopatia diabética, descolamento de retina, DMRI e oclusão vascular.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-10-29",
+      "isPartOf": {
+        "@id": "https://drricardobittar.com.br/#website"
+      },
+      "about": {
+        "@id": "https://drricardobittar.com.br/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://drricardobittar.com.br/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drricardobittar.com.br/assets/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drricardobittar.com.br/#faq",
+      "isPartOf": {
+        "@id": "https://drricardobittar.com.br/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que faz um oftalmologista especialista em retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É o oftalmologista com formação complementar no diagnóstico e tratamento das doenças da retina e do vítreo, como retinopatia diabética, DMRI, descolamento de retina e oclusões vasculares. Realiza exames como mapeamento de retina e OCT, aplicações intravítreas e cirurgias como a vitrectomia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é o mapeamento de retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É o exame do fundo do olho feito com a pupila dilatada. Permite avaliar toda a retina, inclusive a periferia, e identificar rasgos, hemorragias, alterações da mácula e sinais de retinopatia diabética."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais sintomas na visão exigem atendimento de urgência?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Flashes de luz, aumento repentino de manchas flutuantes, sombra ou cortina escura em parte da visão e perda súbita da visão, mesmo que passageira. Esses sinais podem indicar descolamento de retina ou oclusão vascular."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem tem diabetes precisa ir ao oftalmologista mesmo sem sintomas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A retinopatia diabética não dá sintomas na fase inicial. A recomendação geral é examinar a retina pelo menos uma vez por ano, ou no intervalo definido pelo oftalmologista."
+          }
+        }
+      ]
+    }
+  ]
+}

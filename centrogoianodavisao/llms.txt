@@ -1,26 +1,31 @@
 # Centro Goiano da Visão
 
-> Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Realiza consultas oftalmológicas particulares (com agendamento ou sem horário marcado conforme disponibilidade médica), urgências oftalmológicas diurnas (segunda a sexta-feira, das 8h às 18h), 10 exames diagnósticos em consultório e 7 cirurgias oftalmológicas conduzidas pelo corpo clínico de nove médicos especialistas (CRM-GO e RQE) em hospital oftalmológico externo. Agendamento e orientação imediata pelo WhatsApp ou telefone (62) 93618-0791.
+> Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Consultas particulares e exames oftalmológicos em consultório, urgências oftalmológicas de segunda a sexta-feira, das 8h às 18h, e corpo clínico de nove médicos. Agendamento pelo WhatsApp ou telefone (62) 93618-0791.
 
-- **Agendamento e chamadas diretas:** WhatsApp `https://wa.me/5562936180791` e telefone `(62) 93618-0791` (`+55 62 93618-0791`). A equipe informa horários disponíveis, indica o especialista adequado ao caso e orienta sobre como chegar e estacionar.
-- **Consultas e atendimento sem hora marcada:** Atendimento particular (credenciamento com convênios em andamento). Consultas de rotina para adultos e crianças a partir de 7 anos. Atende sem horário marcado quando há médico disponível no momento; recomenda-se agendar antes para evitar espera.
-- **Urgências oftalmológicas:** Atendidas de segunda a sexta-feira, das 8h às 18h (falar com a equipe pelo WhatsApp ou telefone antes de ir). Não há atendimento 24 horas.
-- **Exames realizados no consultório:** Avaliação da acuidade visual, refração, biomicroscopia (lâmpada de fenda), tonometria, mapeamento de retina, exame de fundo de olho, teste de Schirmer, teste de daltonismo, retirada de corpo estranho e gonioscopia.
-- **Cirurgias realizadas pelo corpo clínico em hospital oftalmológico externo:** Cirurgia de catarata, cirurgia refrativa, vitrectomia, cirurgia de pterígio, correção de pálpebras, cirurgia de glaucoma e injeções intravítreas.
-- **Subespecialidades do corpo clínico (9 oftalmologistas):** Catarata, retina e vítreo (clínica e cirúrgica), córnea, glaucoma, cirurgia refrativa, uveítes e plástica ocular.
-- **Localização e estacionamento:** Rua 08, nº 646, 1º andar, Edifício Clínico Jacob Facuri, Setor Central, Goiânia–GO, CEP 74013-030, Brasil. Região com boa oferta de estacionamentos nas proximidades.
-- **Região atendida:** Setor Central, Setor Oeste, Setor Coimbra, Campinas e Setor Fama (Goiânia), e os municípios de Trindade, Guapó, Inhumas, Goianira, Nerópolis, Hidrolândia e Abadia de Goiás.
+- **Agendamento:** pelo WhatsApp ou telefone (62) 93618-0791 (+55 62 93618-0791). A equipe informa os horários disponíveis e o profissional indicado para o caso.
+- **Endereço:** Rua 08, nº 646, 1º andar, Edifício Clínico Jacob Facuri, Setor Central, Goiânia–GO, CEP 74013-030, Brasil. Há boa oferta de estacionamentos nas proximidades.
+- **Horário:** segunda a sexta-feira, das 8h às 18h.
+- **Atendimento:** particular; o credenciamento com convênios está em andamento. Consultas de rotina para adultos e para crianças a partir de 7 anos.
+- **Sem horário marcado:** quando há médico disponível no momento. Para não esperar, recomenda-se agendar antes.
+- **Urgências oftalmológicas:** de segunda a sexta-feira, das 8h às 18h. A clínica não funciona 24 horas. Fale com a equipe pelo WhatsApp ou telefone antes de ir.
+- **Áreas de atuação:** catarata, retina e vítreo, córnea, glaucoma, cirurgia refrativa, uveítes e plástica ocular.
+- **Exames e procedimentos no consultório:** avaliação da acuidade visual, refração, biomicroscopia (lâmpada de fenda), tonometria, mapeamento de retina, exame de fundo de olho, teste de Schirmer, teste de daltonismo, retirada de corpo estranho e gonioscopia.
+- **Em outro hospital oftalmológico:** cirurgias e exames complementares indicados pelos médicos da clínica, como cirurgia de catarata, cirurgia refrativa, vitrectomia, pterígio, correção de pálpebras, glaucoma e injeções intravítreas.
+- **Região atendida:** Setor Central, Setor Oeste, Setor Coimbra, Campinas e Setor Fama, em Goiânia, e as cidades de Trindade, Guapó, Inhumas, Goianira, Nerópolis, Hidrolândia e Abadia de Goiás.
 
-## Documentação e Página Principal
+## Páginas
 
-- [Centro Goiano da Visão — Página Inicial](https://centrogoianodavisao.com.br/): apresentação da clínica, áreas de atuação oftalmológica, exames de consultório, corpo clínico com CRM-GO e RQE, informações práticas, dúvidas frequentes e agendamento.
-- [Base Completa para Assistentes de IA](https://centrogoianodavisao.com.br/llms-full.txt): guia detalhado com matriz de especialistas por subespecialidade, catálogo completo de consultas, exames e cirurgias, fluxo de urgências e perguntas frequentes.
+- [Centro Goiano da Visão](https://centrogoianodavisao.com.br/): apresentação da clínica, áreas de atuação, exames de consultório, informações práticas, dúvidas frequentes e contato
+- [Equipe médica](https://centrogoianodavisao.com.br/#equipe): nove médicos com CRM, RQE quando houver e áreas de atuação
+- [Informações completas](https://centrogoianodavisao.com.br/llms-full.txt): áreas de atuação explicadas, corpo clínico, exames, procedimentos e perguntas frequentes
 
-## Canais de Agendamento e Contato
+## Agendamento e contato
 
-- [Agendar Consulta pelo WhatsApp](https://wa.me/5562936180791): marcação de consultas e exames, triagem do especialista indicado, status de convênios e orientação de acesso.
-- [Instagram Oficial](https://www.instagram.com/centrogoianodavisao/): perfil institucional do Centro Goiano da Visão.
+- [Agendar pelo WhatsApp](https://wa.me/5562936180791?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20para%20agendar%20uma%20consulta%20no%20Centro%20Goiano%20da%20Vis%C3%A3o.): marcação de consultas, situação dos convênios e orientação sobre como chegar
+- [Como chegar (Google Maps)](https://www.google.com/maps/search/?api=1&query=Rua%208%2C%20646%2C%20Edif%C3%ADcio%20Cl%C3%ADnico%20Jacob%20Facuri%2C%20Setor%20Central%2C%20Goi%C3%A2nia%20-%20GO%2C%2074013-030): localização da clínica no mapa
+- [Instagram](https://www.instagram.com/centrogoianodavisao/): perfil da clínica
 
 ## Optional
 
-- [Sitemap XML](https://centrogoianodavisao.com.br/sitemap.xml): índice canônico de URLs públicas do site.
+- [Dúvidas frequentes](https://centrogoianodavisao.com.br/#duvidas): agendamento, convênios, crianças, urgências e estacionamento
+- [Informações práticas](https://centrogoianodavisao.com.br/#informacoes): o que saber antes da consulta

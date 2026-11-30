@@ -37,7 +37,10 @@
       "@id": "https://centrogoianodavisao.com.br/#primaryimage",
       "url": "https://centrogoianodavisao.com.br/_next/static/immutable/media/hero.2yso7g-xg9dbj.webp",
       "contentUrl": "https://centrogoianodavisao.com.br/_next/static/immutable/media/hero.2yso7g-xg9dbj.webp",
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "width": 1500,
+      "height": 2000,
+      "caption": "Recepção do Centro Goiano da Visão, com atendente no balcão e identificação da clínica na parede"
     },
     {
       "@type": "ImageObject",
@@ -52,22 +55,19 @@
       "name": "Centro Goiano da Visão",
       "url": "https://centrogoianodavisao.com.br/",
       "description": "Clínica oftalmológica no Edifício Clínico Jacob Facuri, no Setor Central de Goiânia. Consultas e exames de consultório, com corpo clínico em catarata, retina e vítreo, córnea, glaucoma, cirurgia refrativa, uveítes e plástica ocular. Agendamento pelo WhatsApp ou telefone.",
-      "disambiguatingDescription": "Clínica oftalmológica independente localizada no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Realiza consultas particulares (credenciamento com convênios em andamento) com agendamento ou sem horário marcado conforme disponibilidade médica, consultas de rotina para crianças a partir de 7 anos, urgências oftalmológicas de segunda a sexta-feira das 8h às 18h (sem atendimento 24 horas), 10 exames em consultório e 7 cirurgias conduzidas pelo corpo clínico em hospital oftalmológico externo.",
+      "disambiguatingDescription": "Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Atendimento particular, de segunda a sexta-feira, das 8h às 18h, sem atendimento 24 horas. Cirurgias e exames complementares indicados pelos médicos da clínica são realizados em outro hospital oftalmológico.",
       "logo": {
         "@id": "https://centrogoianodavisao.com.br/#logo"
       },
       "image": [
         "https://centrogoianodavisao.com.br/_next/static/immutable/media/hero.2yso7g-xg9dbj.webp",
+        "https://centrogoianodavisao.com.br/_next/static/immutable/media/recepcao.19k1u957zgqtg.webp",
         "https://centrogoianodavisao.com.br/_next/static/immutable/media/consultorio.198bzm44zce22.webp",
         "https://centrogoianodavisao.com.br/_next/static/immutable/media/sala-de-espera.380xzpfwjoa9i.webp"
       ],
       "foundingDate": "2026-04-15",
       "telephone": "+5562936180791",
-      "isAcceptingNewPatients": true,
-      "medicalSpecialty": {
-        "@type": "MedicalSpecialty",
-        "name": "Oftalmologia"
-      },
+      "medicalSpecialty": "https://schema.org/Ophthalmology",
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -93,13 +93,6 @@
         "postalCode": "74013-030",
         "addressCountry": "BR"
       },
-      "amenityFeature": [
-        {
-          "@type": "LocationFeatureSpecification",
-          "name": "Estacionamentos nas proximidades da Rua 08, Setor Central",
-          "value": true
-        }
-      ],
       "areaServed": [
         {
           "@type": "City",
@@ -228,46 +221,15 @@
       ],
       "knowsAbout": [
         "Oftalmologia",
-        "Consulta oftalmológica",
-        "Urgência oftalmológica",
         "Catarata",
         "Retina e vítreo",
-        "Retina clínica e cirúrgica",
         "Córnea",
         "Glaucoma",
         "Cirurgia refrativa",
         "Uveítes",
-        "Plástica ocular",
-        "Avaliação da acuidade visual",
-        "Refração",
-        "Biomicroscopia (lâmpada de fenda)",
-        "Tonometria",
-        "Mapeamento de retina",
-        "Exame de fundo de olho",
-        "Teste de Schirmer",
-        "Teste de daltonismo",
-        "Retirada de corpo estranho",
-        "Gonioscopia",
-        "Cirurgia de catarata",
-        "Vitrectomia",
-        "Cirurgia de pterígio",
-        "Correção de pálpebras",
-        "Cirurgia de glaucoma",
-        "Injeções intravítreas"
+        "Plástica ocular"
       ],
       "availableService": [
-        {
-          "@type": "MedicalProcedure",
-          "name": "Consulta oftalmológica de rotina (adultos e crianças a partir de 7 anos)"
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Atendimento oftalmológico sem horário marcado (sujeito à disponibilidade médica)"
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Atendimento de urgência oftalmológica (segunda a sexta-feira, das 8h às 18h)"
-        },
         {
           "@type": "MedicalTest",
           "name": "Avaliação da acuidade visual"
@@ -309,59 +271,34 @@
           "name": "Gonioscopia"
         }
       ],
-      "hasOfferCatalog": {
-        "@id": "https://centrogoianodavisao.com.br/#catalog"
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+5562936180791",
+        "contactType": "appointments",
+        "areaServed": "BR",
+        "availableLanguage": "pt-BR",
+        "url": "https://wa.me/5562936180791?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20para%20agendar%20uma%20consulta%20no%20Centro%20Goiano%20da%20Vis%C3%A3o."
       },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+5562936180791",
-          "contactType": "appointments",
-          "areaServed": "BR",
-          "availableLanguage": "pt-BR",
-          "url": "https://wa.me/5562936180791"
-        },
-        {
-          "@type": "ContactPoint",
-          "telephone": "+5562936180791",
-          "contactType": "customer service",
-          "areaServed": "BR",
-          "availableLanguage": "pt-BR",
-          "url": "tel:+5562936180791"
-        }
-      ],
       "potentialAction": [
         {
           "@type": "ReserveAction",
-          "name": "Agendar consulta ou exame pelo WhatsApp",
+          "name": "Agendar consulta pelo WhatsApp",
           "target": {
             "@type": "EntryPoint",
-            "urlTemplate": "https://wa.me/5562936180791",
+            "urlTemplate": "https://wa.me/5562936180791?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20para%20agendar%20uma%20consulta%20no%20Centro%20Goiano%20da%20Vis%C3%A3o.",
             "actionPlatform": [
-              "http://schema.org/DesktopWebPlatform",
-              "http://schema.org/MobileWebPlatform",
-              "http://schema.org/IOSPlatform",
-              "http://schema.org/AndroidPlatform"
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
             ]
-          },
-          "result": {
-            "@type": "Reservation",
-            "name": "Agendamento de Consulta Oftalmológica"
           }
         },
         {
           "@type": "CommunicateAction",
-          "name": "Ligar ou falar com a equipe do Centro Goiano da Visão",
-          "target": [
-            {
-              "@type": "EntryPoint",
-              "urlTemplate": "tel:+5562936180791"
-            },
-            {
-              "@type": "EntryPoint",
-              "urlTemplate": "https://wa.me/5562936180791"
-            }
-          ]
+          "name": "Ligar para o Centro Goiano da Visão",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "tel:+5562936180791"
+          }
         }
       ],
       "employee": [
@@ -392,179 +329,8 @@
         {
           "@id": "https://centrogoianodavisao.com.br/#luanna-lemos-arruda"
         }
-      ]
-    },
-    {
-      "@type": "OfferCatalog",
-      "@id": "https://centrogoianodavisao.com.br/#catalog",
-      "name": "Consultas, Exames e Cirurgias Oftalmológicas — Centro Goiano da Visão",
-      "itemListElement": [
-        {
-          "@type": "OfferCatalog",
-          "name": "Consultas e Atendimentos Ambulatoriais",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Consulta oftalmológica de rotina (adultos e crianças a partir de 7 anos)"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Atendimento oftalmológico sem horário marcado (sujeito à disponibilidade médica)"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Atendimento de urgência oftalmológica (segunda a sexta-feira, das 8h às 18h)"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Avaliação pré-operatória e acompanhamento cirúrgico"
-              }
-            }
-          ]
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Exames e Procedimentos de Consultório",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Avaliação da acuidade visual"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Refração"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Biomicroscopia (lâmpada de fenda)"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Tonometria"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Mapeamento de retina"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Exame de fundo de olho"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Teste de Schirmer"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Teste de daltonismo"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Retirada de corpo estranho"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalTest",
-                "name": "Gonioscopia"
-              }
-            }
-          ]
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Cirurgias Realizadas pelo Corpo Clínico em Hospital Oftalmológico Externo",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Cirurgia de catarata"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Cirurgia refrativa"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Vitrectomia"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Cirurgia de pterígio"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Correção de pálpebras"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Cirurgia de glaucoma"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalProcedure",
-                "name": "Injeções intravítreas"
-              }
-            }
-          ]
-        }
-      ]
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua%208%2C%20646%2C%20Edif%C3%ADcio%20Cl%C3%ADnico%20Jacob%20Facuri%2C%20Setor%20Central%2C%20Goi%C3%A2nia%20-%20GO%2C%2074013-030"
     },
     {
       "@type": "Person",
@@ -572,7 +338,7 @@
       "name": "Alexandre Nogueira Santos",
       "honorificPrefix": "Dr.",
       "jobTitle": "Médico Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#alexandre-nogueira-santos",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/alexandre-nogueira-santos.0rbkbqb77n9lk.webp",
       "knowsAbout": [
         "Catarata",
@@ -612,7 +378,7 @@
       "name": "Ricardo Henrique Goulart Bittar",
       "honorificPrefix": "Dr.",
       "jobTitle": "Médico Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#ricardo-henrique-goulart-bittar",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/ricardo-henrique-goulart-bittar.0harx88k2zvgr.webp",
       "knowsAbout": [
         "Catarata",
@@ -652,7 +418,7 @@
       "name": "Hugo Soares de A. P. Farias",
       "honorificPrefix": "Dr.",
       "jobTitle": "Médico Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#hugo-soares-de-a-p-farias",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/hugo-soares-farias.22gq26kwhudzs.webp",
       "knowsAbout": [
         "Catarata",
@@ -692,7 +458,7 @@
       "name": "Carlos Antonio Rosa Filho",
       "honorificPrefix": "Dr.",
       "jobTitle": "Médico Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#carlos-antonio-rosa-filho",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/carlos-antonio-rosa-filho.3mgpv8sv8kkbn.webp",
       "knowsAbout": [
         "Catarata",
@@ -732,7 +498,7 @@
       "name": "Izabela Aguiar de Faria",
       "honorificPrefix": "Dra.",
       "jobTitle": "Médica Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#izabela-aguiar-de-faria",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/izabela-aguiar-de-faria.3ncgolw3nc05n.webp",
       "knowsAbout": [
         "Retina e vítreo",
@@ -773,7 +539,7 @@
       "name": "Nathalia Cruvinel M. Carneiro",
       "honorificPrefix": "Dra.",
       "jobTitle": "Médica Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#nathalia-cruvinel-m-carneiro",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/nathalia-cruvinel-carneiro.1i3tp9b_ivpyj.webp",
       "knowsAbout": [
         "Catarata",
@@ -813,7 +579,7 @@
       "name": "Suzane Cristina de Lima Filgueira",
       "honorificPrefix": "Dra.",
       "jobTitle": "Médica Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#suzane-cristina-de-lima-filgueira",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/suzane-cristina-de-lima-filgueira.38wdxopsk6j5v.webp",
       "knowsAbout": [
         "Retina clínica e cirúrgica",
@@ -852,14 +618,9 @@
       "@id": "https://centrogoianodavisao.com.br/#anne-moura-almeida",
       "name": "Anne Moura Almeida",
       "honorificPrefix": "Dra.",
-      "jobTitle": "Médica Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "jobTitle": "Médica",
+      "url": "https://centrogoianodavisao.com.br/#anne-moura-almeida",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/anne-moura-almeida.0i8zckf7si7t2.webp",
-      "knowsAbout": [
-        "Córnea",
-        "Catarata",
-        "Cirurgia refrativa"
-      ],
       "identifier": [
         {
           "@type": "PropertyValue",
@@ -884,7 +645,7 @@
       "name": "Luanna Lemos Arruda",
       "honorificPrefix": "Dra.",
       "jobTitle": "Médica Oftalmologista",
-      "url": "https://centrogoianodavisao.com.br/#equipe",
+      "url": "https://centrogoianodavisao.com.br/#luanna-lemos-arruda",
       "image": "https://centrogoianodavisao.com.br/_next/static/immutable/media/luanna-lemos-arruda.3u2oi4ejkhoth.webp",
       "knowsAbout": [
         "Catarata",
@@ -918,71 +679,6 @@
       "worksFor": {
         "@id": "https://centrogoianodavisao.com.br/#organization"
       }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://centrogoianodavisao.com.br/#faq",
-      "isPartOf": {
-        "@id": "https://centrogoianodavisao.com.br/#webpage"
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Como faço para agendar uma consulta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pelo WhatsApp ou pelo telefone (62) 93618-0791. A equipe informa os horários disponíveis e o profissional indicado para o seu caso."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Posso ir sem agendamento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Atendemos sem horário marcado quando há médico disponível no momento. Para não esperar, recomendamos agendar antes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A clínica aceita convênio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No momento o atendimento é particular. Os credenciamentos com convênios estão em andamento; consulte a equipe sobre a situação atual."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Vocês atendem crianças?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. Consultas de rotina para crianças a partir de 7 anos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "E em caso de urgência?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Atendemos urgências oftalmológicas de segunda a sexta-feira, das 8h às 18h. Não há atendimento 24 horas. Fale com a equipe pelo WhatsApp ou telefone antes de vir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Onde fica a clínica?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Rua 08, nº 646, 1º andar, Edifício Clínico Jacob Facuri, Setor Central, Goiânia–GO, CEP 74013-030."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tem estacionamento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A clínica fica na Rua 08, no Setor Central, região com boa oferta de estacionamentos nas proximidades. Se preferir, nossa equipe pode orientar sobre como chegar pelo WhatsApp."
-          }
-        }
-      ]
     }
   ]
 }

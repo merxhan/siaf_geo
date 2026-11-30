@@ -1,81 +1,49 @@
+# robots.txt - https://drricardobittar.com.br/
+# Revisado em 29/11/2026 conforme a documentacao oficial de cada operador.
+# Objetivo: permitir busca, citacao em respostas de IA e acesso a pedido do usuario.
+
 User-agent: *
-Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
 
+# Busca e citacao em respostas de IA
 User-agent: OAI-SearchBot
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: ChatGPT-User
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: Claude-SearchBot
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: Claude-User
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: PerplexityBot
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: Perplexity-User
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: GoogleOther
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: Google-Agent
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: DuckAssistBot
-Allow: /
+User-agent: Amzn-SearchBot
+User-agent: meta-webindexer
+User-agent: MistralAI-Index
+User-agent: Applebot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
 
+# Acesso iniciado por um usuario (alguns destes podem ignorar o robots.txt)
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+User-agent: Google-Agent
 User-agent: Meta-ExternalFetcher
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: MistralAI-User
-Allow: /
+User-agent: Amzn-User
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
 
+# Treinamento de modelos: permitido por decisao confirmada, para fortalecer a marca.
+# Google-Extended tambem controla o uso como fonte no app Gemini: manter Allow.
 User-agent: GPTBot
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: ClaudeBot
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: anthropic-ai
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: Google-Extended
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
 User-agent: Applebot-Extended
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-User-agent: Meta-ExternalAgent
-Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
+User-agent: meta-externalagent
 User-agent: Amazonbot
-Allow: /
+User-agent: MistralAI-Training
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
 
-User-agent: cohere-ai
+# Preferencia comum de treinamento (rascunho IETF AIPREF; Microsoft a partir de
+# fev/2027, Google previsto para 2027). Para recusar treinamento, usar Disallow: /
+User-agent: __usage_ai-training
 Allow: /
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://drricardobittar.com.br/sitemap.xml

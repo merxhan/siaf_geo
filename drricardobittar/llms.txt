@@ -1,27 +1,26 @@
-# Dr. Ricardo Bittar · Oftalmologista em Goiânia
+# Dr. Ricardo Bittar · Médico oftalmologista em Goiânia
 
-> Médico oftalmologista em Goiânia (GO) com atuação em Retina Clínica e Cirúrgica, Vítreo e Cirurgia de Catarata no Hospital de Olhos de Goiânia. Realiza consultas especializadas, exames diagnósticos da retina, injeções intravítreas (anti-VEGF), fotocoagulação a laser e cirurgias de catarata e retina.
+> Dr. Ricardo Henrique Goulart Bittar, médico oftalmologista (CRM-GO 14978 · RQE 10399) em Goiânia, com especialização em Retina Clínica e Cirúrgica pela Santa Casa de Belo Horizonte. Atua em catarata, retina e vítreo no Hospital de Olhos de Goiânia.
 
-- **Agendamento de consultas, exames e cirurgias (WhatsApp):** https://wa.me/5562991083303
-- **Telefone para contato e urgências oftalmológicas:** +55 62 99108-3303
-- **Local de atendimento:** Hospital de Olhos de Goiânia — Av. Dr. Ismerino Soares de Carvalho, 251, Setor Aeroporto, Goiânia - GO, CEP 74075-040, Brasil
-- **Localização no Google Maps:** https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8
-- **Formação institucional:** Especialização em Retina Clínica e Cirúrgica pela Santa Casa de Belo Horizonte
-- **Desambiguação:** Médico oftalmologista atuante em Goiânia, Goiás, Brasil (não confundir com homônimos da área política ou hoteleira).
-- **Sinais de alerta para avaliação imediata:** Perda súbita da visão em um olho, flashes de luz intensos, aumento repentino de moscas volantes ou sombra/cortina no campo visual exigem atendimento oftalmológico urgente.
+- Local de atendimento: Hospital de Olhos de Goiânia, Av. Dr. Ismerino Soares de Carvalho, 251, Setor Aeroporto, Goiânia/GO, CEP 74075-040, Brasil
+- Telefone oficial e WhatsApp para agendamento: (62) 99108-3303 (https://wa.me/5562991083303), com a Patrícia, de segunda a sexta, das 8h às 18h
+- Atendimento: somente particular
+- Mapa: https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8
+- Instagram oficial: https://www.instagram.com/dr.ricardobittar
+- Urgência: flashes de luz, aumento repentino de manchas flutuantes, sombra na visão ou perda súbita da visão exigem pronto-atendimento imediato. O WhatsApp é um canal de agendamento, não um serviço de emergência.
 
-## Página principal e agendamento
+## Página principal
 
-- [Oftalmologista em Goiânia · Retina e Catarata | Dr. Ricardo Bittar](https://drricardobittar.com.br/): apresentação do médico, consultas, cirurgias, sinais de alerta oftalmológico, endereço no Hospital de Olhos de Goiânia e canal direto de agendamento.
+- [Oftalmologista em Goiânia · Retina e Catarata](https://drricardobittar.com.br/): apresentação do médico, condições tratadas, sinais de urgência, endereço, perguntas frequentes e agendamento.
 
-## Condições clínicas, cirurgias e tratamentos
+## Condições e tratamentos
 
-- [Catarata: sintomas, causas e cirurgia](https://drricardobittar.com.br/catarata/): avaliação pré-operatória, cirurgia de catarata com implante de lente intraocular (LIO), sintomas e recuperação pós-operatória em Goiânia.
-- [Retinopatia diabética: sintomas, fases e tratamento](https://drricardobittar.com.br/retinopatia-diabetica/): acompanhamento preventivo para pacientes com diabetes, mapeamento de retina, OCT, terapia intravítrea com anti-VEGF, fotocoagulação a laser e vitrectomia.
-- [Descolamento de retina: sintomas, causas e tratamentos](https://drricardobittar.com.br/descolamento-de-retina/): atendimento de urgência para flashes de luz, moscas volantes súbitas e sombra na visão; tratamento cirúrgico por vitrectomia, retinopexia pneumática ou introflexão escleral.
-- [DMRI: degeneração macular relacionada à idade](https://drricardobittar.com.br/dmri-degeneracao-macular/): diagnóstico e tratamento da degeneração macular seca e úmida (exsudativa) após os 50 anos, acompanhamento macular e injeção intravítrea de anti-VEGF.
-- [Oclusão vascular da retina: sintomas, causas e tratamentos](https://drricardobittar.com.br/oclusao-vascular-da-retina/): avaliação urgente de perda visual súbita e indolor, diferenciação entre oclusão arterial e venosa da retina, terapia anti-VEGF e laser.
+- [Catarata: sintomas, causas e cirurgia](https://drricardobittar.com.br/catarata/): sintomas, causas, facoemulsificação, tipos de lente intraocular, recuperação e quando operar.
+- [Retinopatia diabética: sintomas, fases e tratamento](https://drricardobittar.com.br/retinopatia-diabetica/): fases, sintomas, fatores de risco, exames, injeção intravítrea de anti-VEGF, laser e vitrectomia.
+- [Descolamento de retina: sintomas, causas e tratamentos](https://drricardobittar.com.br/descolamento-de-retina/): sinais de alerta, tipos, tratamento cirúrgico e quando procurar atendimento urgente.
+- [DMRI: degeneração macular relacionada à idade](https://drricardobittar.com.br/dmri-degeneracao-macular/): sintomas, formas seca e úmida, tratamento com anti-VEGF e acompanhamento após os 50 anos.
+- [Oclusão vascular da retina](https://drricardobittar.com.br/oclusao-vascular-da-retina/): perda súbita da visão, oclusão arterial e venosa, tratamento e urgência.
 
 ## Optional
 
-- [Corpus completo de serviços, cirurgias e atendimento (llms-full.txt)](https://drricardobittar.com.br/llms-full.txt): guia detalhado de consultas, procedimentos cirúrgicos, exames de retina, protocolos de urgência, localização em Goiânia e perguntas frequentes.
+- [Texto completo das páginas (llms-full.txt)](https://drricardobittar.com.br/llms-full.txt): conteúdo clínico revisado, dados de identificação e perguntas frequentes em um único arquivo.

@@ -1,0 +1,292 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drricardobittar.com.br/descolamento-de-retina/#webpage",
+      "url": "https://drricardobittar.com.br/descolamento-de-retina/",
+      "name": "Descolamento de retina: sintomas, causas e tratamentos",
+      "description": "Flashes de luz, manchas flutuantes ou sombra na visão podem indicar descolamento de retina. Sintomas, tipos e tratamento. Dr. Ricardo Bittar, retina, Goiânia.",
+      "inLanguage": "pt-BR",
+      "lastReviewed": "2026-10-29",
+      "dateModified": "2026-10-29",
+      "reviewedBy": {
+        "@id": "https://drricardobittar.com.br/#person"
+      },
+      "author": {
+        "@id": "https://drricardobittar.com.br/#person"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Descolamento de retina",
+        "alternateName": "Retinal detachment",
+        "possibleTreatment": {
+          "@type": "MedicalTherapy",
+          "name": "Vitrectomia via pars plana; retinopexia"
+        }
+      },
+      "audience": {
+        "@type": "Patient"
+      },
+      "isPartOf": {
+        "@id": "https://drricardobittar.com.br/#website"
+      },
+      "publisher": {
+        "@id": "https://drricardobittar.com.br/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://drricardobittar.com.br/descolamento-de-retina/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://drricardobittar.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Descolamento de retina",
+          "item": "https://drricardobittar.com.br/descolamento-de-retina/"
+        }
+      ],
+      "@id": "https://drricardobittar.com.br/descolamento-de-retina/#breadcrumb"
+    },
+    {
+      "@type": "IndividualPhysician",
+      "@id": "https://drricardobittar.com.br/#organization",
+      "name": "Dr. Ricardo Bittar",
+      "description": "Dr. Ricardo Henrique Goulart Bittar, médico oftalmologista (CRM-GO 14978 · RQE 10399) em Goiânia, com especialização em Retina Clínica e Cirúrgica pela Santa Casa de Belo Horizonte. Atua em catarata, retina e vítreo no Hospital de Olhos de Goiânia.",
+      "url": "https://drricardobittar.com.br/",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://drricardobittar.com.br/#portrait",
+        "url": "https://drricardobittar.com.br/assets/ricardo-portrait.webp",
+        "width": 860,
+        "height": 1302,
+        "caption": "Dr. Ricardo Bittar, médico oftalmologista em Goiânia"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://drricardobittar.com.br/assets/ricardo-logo.png",
+        "width": 768,
+        "height": 120
+      },
+      "telephone": "+55-62-99108-3303",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-GO",
+          "value": "14978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "RQE",
+          "value": "10399"
+        }
+      ],
+      "medicalSpecialty": "https://schema.org/Ophthalmology",
+      "occupationalCategory": "Médico oftalmologista",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Dr. Ismerino Soares de Carvalho, 251, Setor Aeroporto",
+        "addressLocality": "Goiânia",
+        "addressRegion": "GO",
+        "postalCode": "74075-040",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -16.674992,
+        "longitude": -49.2671205
+      },
+      "hasMap": "https://maps.app.goo.gl/GDHXd8AqjskFLZ7T8",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Goiânia"
+        },
+        {
+          "@type": "State",
+          "name": "Goiás"
+        }
+      ],
+      "hospitalAffiliation": {
+        "@id": "https://drricardobittar.com.br/#hospital"
+      },
+      "practicesAt": {
+        "@id": "https://drricardobittar.com.br/#hospital"
+      },
+      "employee": {
+        "@id": "https://drricardobittar.com.br/#person"
+      },
+      "knowsAbout": [
+        "Catarata",
+        "Retinopatia diabética",
+        "Descolamento de retina",
+        "Degeneração macular relacionada à idade (DMRI)",
+        "Oclusão vascular da retina",
+        "Retina e vítreo"
+      ],
+      "availableService": [
+        {
+          "@type": "SurgicalProcedure",
+          "name": "Cirurgia de catarata (facoemulsificação com implante de lente intraocular)",
+          "url": "https://drricardobittar.com.br/catarata/",
+          "description": "Cirurgia de catarata com anestesia local, sem internação, com implante de lente intraocular."
+        },
+        {
+          "@type": "SurgicalProcedure",
+          "name": "Vitrectomia via pars plana",
+          "url": "https://drricardobittar.com.br/descolamento-de-retina/",
+          "description": "Cirurgia vitreorretiniana indicada em casos de descolamento de retina e de retinopatia diabética."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Injeção intravítrea de anti-VEGF",
+          "url": "https://drricardobittar.com.br/dmri-degeneracao-macular/",
+          "description": "Tratamento da DMRI úmida e do edema macular na retinopatia diabética e na oclusão venosa da retina."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Fotocoagulação a laser na retina",
+          "url": "https://drricardobittar.com.br/retinopatia-diabetica/",
+          "description": "Tratamento a laser indicado em casos selecionados de doenças da retina."
+        },
+        {
+          "@type": "DiagnosticProcedure",
+          "name": "Mapeamento de retina",
+          "url": "https://drricardobittar.com.br/",
+          "description": "Exame do fundo do olho com a pupila dilatada para avaliar toda a retina."
+        },
+        {
+          "@type": "DiagnosticProcedure",
+          "name": "Tomografia de coerência óptica (OCT)",
+          "url": "https://drricardobittar.com.br/retinopatia-diabetica/",
+          "description": "Exame de imagem que avalia as camadas da retina e mede o edema da mácula."
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "agendamento",
+        "telephone": "+55-62-99108-3303",
+        "url": "https://wa.me/5562991083303",
+        "areaServed": "BR",
+        "availableLanguage": "pt-BR",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "potentialAction": {
+        "@type": "ScheduleAction",
+        "name": "Agendar consulta pelo WhatsApp",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/5562991083303"
+        }
+      },
+      "sameAs": [
+        "https://www.instagram.com/dr.ricardobittar",
+        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+      ],
+      "alternateName": "Dr. Ricardo Henrique Goulart Bittar"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://drricardobittar.com.br/#person",
+      "name": "Ricardo Henrique Goulart Bittar",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Médico oftalmologista",
+      "description": "Dr. Ricardo Henrique Goulart Bittar, médico oftalmologista (CRM-GO 14978 · RQE 10399) em Goiânia, com especialização em Retina Clínica e Cirúrgica pela Santa Casa de Belo Horizonte. Atua em catarata, retina e vítreo no Hospital de Olhos de Goiânia.",
+      "url": "https://drricardobittar.com.br/",
+      "image": {
+        "@id": "https://drricardobittar.com.br/#portrait"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-GO",
+          "value": "14978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "RQE",
+          "value": "10399"
+        }
+      ],
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Santa Casa de Belo Horizonte"
+      },
+      "affiliation": {
+        "@id": "https://drricardobittar.com.br/#hospital"
+      },
+      "sameAs": [
+        "https://www.instagram.com/dr.ricardobittar",
+        "https://www.doctoralia.com.br/ricardo-bittar/oftalmologista/goiania"
+      ],
+      "alternateName": "Ricardo Bittar"
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://drricardobittar.com.br/#hospital",
+      "name": "Hospital de Olhos de Goiânia",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Dr. Ismerino Soares de Carvalho, 251, Setor Aeroporto",
+        "addressLocality": "Goiânia",
+        "addressRegion": "GO",
+        "postalCode": "74075-040",
+        "addressCountry": "BR"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://drricardobittar.com.br/#website",
+      "url": "https://drricardobittar.com.br/",
+      "name": "Dr. Ricardo Bittar",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://drricardobittar.com.br/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drricardobittar.com.br/descolamento-de-retina/#faq",
+      "isPartOf": {
+        "@id": "https://drricardobittar.com.br/descolamento-de-retina/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Descolamento de retina tem cura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muitos casos podem ser tratados com sucesso, especialmente quando diagnosticados precocemente. A recuperação da visão depende de fatores como o tempo de evolução, a extensão do descolamento e o comprometimento da mácula, região responsável pela visão central. Por isso, o diagnóstico rápido faz diferença."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando procurar um especialista em retina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ao perceber flashes luminosos, aumento repentino de manchas flutuantes, sombras ou perda de visão, procure atendimento oftalmológico de urgência. O diagnóstico e o tratamento adequados são fundamentais para evitar complicações."
+          }
+        }
+      ]
+    }
+  ]
+}

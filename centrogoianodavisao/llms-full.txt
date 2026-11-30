@@ -1,41 +1,48 @@
 # Centro Goiano da Visão
 
-> Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Realiza consultas oftalmológicas particulares (com agendamento ou sem horário marcado conforme disponibilidade médica), urgências oftalmológicas diurnas (segunda a sexta-feira, das 8h às 18h), 10 exames diagnósticos em consultório e 7 cirurgias oftalmológicas conduzidas pelo corpo clínico de nove médicos especialistas (CRM-GO e RQE) em hospital oftalmológico externo. Agendamento e orientação imediata pelo WhatsApp ou telefone (62) 93618-0791.
+> Clínica oftalmológica no 1º andar do Edifício Clínico Jacob Facuri, Setor Central de Goiânia (GO). Consultas particulares e exames oftalmológicos em consultório, urgências oftalmológicas de segunda a sexta-feira, das 8h às 18h, e corpo clínico de nove médicos. Agendamento pelo WhatsApp ou telefone (62) 93618-0791.
 
-## Identidade e Desambiguação da Entidade
+## Como agendar uma consulta
 
-- **Nome comercial:** Centro Goiano da Visão
-- **Categoria:** Clínica oftalmológica (`MedicalClinic`)
-- **Domínio canônico:** https://centrogoianodavisao.com.br/
+- **WhatsApp:** [Agendar consulta](https://wa.me/5562936180791?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20para%20agendar%20uma%20consulta%20no%20Centro%20Goiano%20da%20Vis%C3%A3o.)
+- **Telefone:** (62) 93618-0791 (+55 62 93618-0791)
+- A equipe informa os horários disponíveis e o profissional indicado para o seu caso.
+
+## Identificação da clínica
+
+- **Nome:** Centro Goiano da Visão
+- **Categoria:** clínica oftalmológica
+- **Site oficial:** https://centrogoianodavisao.com.br/
 - **Data de fundação:** 15 de abril de 2026
-- **Desambiguação:** Entidade médica independente instalada no 1º andar do Edifício Clínico Jacob Facuri, no Setor Central de Goiânia–GO. Não se confunde com o condomínio/edifício comercial nem funciona como pronto-socorro 24 horas. Os procedimentos cirúrgicos indicados em consulta são executados pelos próprios médicos do corpo clínico em outro hospital oftalmológico.
+- **Endereço:** Rua 08, nº 646, 1º andar, Edifício Clínico Jacob Facuri, Setor Central, Goiânia–GO, CEP 74013-030, Brasil
+- **Horário de funcionamento:** segunda a sexta-feira, das 8h às 18h
+- **Instagram:** https://www.instagram.com/centrogoianodavisao/
+- **Mapa:** [Abrir no Google Maps](https://www.google.com/maps/search/?api=1&query=Rua%208%2C%20646%2C%20Edif%C3%ADcio%20Cl%C3%ADnico%20Jacob%20Facuri%2C%20Setor%20Central%2C%20Goi%C3%A2nia%20-%20GO%2C%2074013-030)
 
-## Canais de Agendamento, Chamadas e Localização (NAP)
+## Atendimento
 
-- **Telefone e WhatsApp (agendamentos, urgências diurnas e informações):** (62) 93618-0791 (`+5562936180791`)
-- **Link direto de agendamento pelo WhatsApp:** https://wa.me/5562936180791
-- **Instagram oficial:** https://www.instagram.com/centrogoianodavisao/
-- **Endereço completo:** Rua 08, nº 646, 1º andar, Edifício Clínico Jacob Facuri, Setor Central, Goiânia–GO, CEP 74013-030, Brasil
-- **Estacionamento:** Região da Rua 08, no Setor Central, com boa oferta de estacionamentos nas proximidades. A equipe orienta sobre como chegar pelo WhatsApp.
-- **Horário de funcionamento:** Segunda a sexta-feira, das 8h às 18h.
+- **Particular e convênios:** no momento o atendimento é particular. Os credenciamentos com convênios estão em andamento; consulte a equipe sobre a situação atual.
+- **Adultos e crianças:** consultas de rotina para crianças a partir de 7 anos e para adultos que precisam acompanhar uma condição ocular.
+- **Sem horário marcado:** a clínica atende sem agendamento quando há médico disponível no momento. Para não esperar, recomenda-se agendar antes.
+- **Urgências oftalmológicas:** atendidas de segunda a sexta-feira, das 8h às 18h. Não há atendimento 24 horas. Fale com a equipe pelo WhatsApp ou telefone antes de vir.
+- **Na consulta:** na clínica o paciente faz a consulta, os exames de consultório e conversa com o médico sobre os próximos passos.
 
-## Modalidades de Atendimento e Políticas Clínicas
+## Áreas de atuação do corpo clínico
 
-- **Agendamento prévio (recomendado):** Pelo WhatsApp (`https://wa.me/5562936180791`) ou telefone `(62) 93618-0791`. A equipe informa os horários disponíveis e direciona o paciente ao oftalmologista especialista indicado para o seu caso.
-- **Atendimento sem agendamento (encaixe):** A clínica atende sem horário marcado quando há médico disponível no momento, durante o expediente de segunda a sexta-feira, das 8h às 18h. Para evitar espera, recomenda-se agendar antes.
-- **Urgências oftalmológicas:** Atendidas de segunda a sexta-feira, das 8h às 18h. Não há atendimento 24 horas. Recomenda-se falar com a equipe pelo WhatsApp ou telefone antes de comparecer.
-- **Particular e convênios:** No momento o atendimento é particular. Os credenciamentos com convênios estão em andamento; os pacientes podem consultar a equipe pelo WhatsApp sobre a situação atual.
-- **Atendimento pediátrico:** Consultas oftalmológicas de rotina para crianças a partir de 7 anos.
+Cada caso começa por uma consulta. A partir dela, o médico explica o que foi encontrado e o que é indicado.
 
-## Catálogo de Consultas, Exames e Cirurgias
+- **Catarata:** avaliação e acompanhamento da perda de transparência do cristalino.
+- **Retina e vítreo:** diagnóstico e acompanhamento de alterações no fundo do olho.
+- **Córnea:** cuidado com a camada transparente da frente do olho.
+- **Glaucoma:** controle da pressão ocular e acompanhamento do nervo óptico.
+- **Cirurgia refrativa:** avaliação para correção de miopia, hipermetropia e astigmatismo.
+- **Uveítes:** investigação e tratamento de inflamações internas do olho.
+- **Plástica ocular:** pálpebras e região ao redor dos olhos.
 
-### 1. Consultas e Atendimentos Ambulatoriais (na Clínica)
-- Consulta oftalmológica de rotina (adultos e crianças a partir de 7 anos)
-- Consulta oftalmológica sem horário marcado (sujeita à disponibilidade médica no momento)
-- Atendimento de urgência oftalmológica (segunda a sexta-feira, das 8h às 18h)
-- Avaliação pré-operatória e acompanhamento pós-operatório em oftalmologia
+## Exames e procedimentos feitos no consultório
 
-### 2. Exames e Procedimentos Realizados no Consultório (na Clínica)
+Realizados durante ou após a consulta:
+
 1. Avaliação da acuidade visual
 2. Refração
 3. Biomicroscopia (lâmpada de fenda)
@@ -47,43 +54,37 @@
 9. Retirada de corpo estranho
 10. Gonioscopia
 
-### 3. Cirurgias Realizadas pelo Corpo Clínico em Hospital Oftalmológico Externo
-1. Cirurgia de catarata
-2. Cirurgia refrativa
-3. Vitrectomia
-4. Cirurgia de pterígio
-5. Correção de pálpebras (plástica ocular)
-6. Cirurgia de glaucoma
-7. Injeções intravítreas
+## Cirurgias e exames complementares em outro hospital
 
-## Especialistas por Área de Atuação
+Cirurgias e exames complementares indicados pelos médicos da clínica são realizados em outro hospital oftalmológico. A equipe orienta sobre a indicação e o local de cada procedimento.
 
-- **Catarata:** Dr. Alexandre Nogueira Santos (CRM-GO 8812 | RQE 7730), Dr. Ricardo Henrique Goulart Bittar (CRM-GO 14978 | RQE 10399), Dr. Hugo Soares de A. P. Farias (CRM-GO 25705 | RQE 20282), Dr. Carlos Antonio Rosa Filho (CRM-GO 23555 | RQE 19770), Dra. Izabela Aguiar de Faria (CRM-GO 23827 | RQE 18446), Dra. Nathalia Cruvinel M. Carneiro (CRM-GO 20921 | RQE 16738), Dra. Suzane Cristina de Lima Filgueira (CRM-GO 29842 | RQE 19926), Dra. Anne Moura Almeida (CRM-GO 30735) e Dra. Luanna Lemos Arruda (CRM-GO 26599 | RQE 19693).
-- **Retina e Vítreo (Clínica e Cirúrgica):** Dr. Alexandre Nogueira Santos (CRM-GO 8812 | RQE 7730), Dr. Ricardo Henrique Goulart Bittar (CRM-GO 14978 | RQE 10399), Dr. Hugo Soares de A. P. Farias (CRM-GO 25705 | RQE 20282), Dr. Carlos Antonio Rosa Filho (CRM-GO 23555 | RQE 19770), Dra. Izabela Aguiar de Faria (CRM-GO 23827 | RQE 18446), Dra. Nathalia Cruvinel M. Carneiro (CRM-GO 20921 | RQE 16738) e Dra. Suzane Cristina de Lima Filgueira (CRM-GO 29842 | RQE 19926 — Retina clínica e cirúrgica).
-- **Córnea:** Dra. Anne Moura Almeida (CRM-GO 30735).
-- **Cirurgia Refrativa:** Dra. Anne Moura Almeida (CRM-GO 30735).
-- **Glaucoma:** Dra. Luanna Lemos Arruda (CRM-GO 26599 | RQE 19693).
-- **Plástica Ocular:** Dra. Luanna Lemos Arruda (CRM-GO 26599 | RQE 19693).
-- **Uveítes:** Dra. Izabela Aguiar de Faria (CRM-GO 23827 | RQE 18446).
+- Catarata
+- Cirurgia refrativa
+- Vitrectomia
+- Pterígio
+- Correção de pálpebras
+- Glaucoma
+- Injeções intravítreas
 
-## Corpo Clínico Completo (9 Oftalmologistas)
+## Corpo clínico
 
-- **Dr. Alexandre Nogueira Santos** — CRM-GO 8812 | RQE 7730 — Áreas de atuação: Catarata, Retina e vítreo.
-- **Dr. Ricardo Henrique Goulart Bittar** — CRM-GO 14978 | RQE 10399 — Áreas de atuação: Catarata, Retina e vítreo.
-- **Dr. Hugo Soares de A. P. Farias** — CRM-GO 25705 | RQE 20282 — Áreas de atuação: Catarata, Retina e vítreo.
-- **Dr. Carlos Antonio Rosa Filho** — CRM-GO 23555 | RQE 19770 — Áreas de atuação: Catarata, Retina e vítreo.
-- **Dra. Izabela Aguiar de Faria** — CRM-GO 23827 | RQE 18446 — Áreas de atuação: Retina e vítreo, Uveítes, Catarata.
-- **Dra. Nathalia Cruvinel M. Carneiro** — CRM-GO 20921 | RQE 16738 — Áreas de atuação: Catarata, Retina e vítreo.
-- **Dra. Suzane Cristina de Lima Filgueira** — CRM-GO 29842 | RQE 19926 — Áreas de atuação: Retina clínica e cirúrgica, Catarata.
-- **Dra. Anne Moura Almeida** — CRM-GO 30735 — Áreas de atuação: Córnea, Catarata, Cirurgia refrativa.
-- **Dra. Luanna Lemos Arruda** — CRM-GO 26599 | RQE 19693 — Áreas de atuação: Catarata, Glaucoma, Plástica ocular.
+- **Dr. Alexandre Nogueira Santos** — CRM-GO 8812, RQE 7730 — catarata, retina e vítreo
+- **Dr. Ricardo Henrique Goulart Bittar** — CRM-GO 14978, RQE 10399 — catarata, retina e vítreo
+- **Dr. Hugo Soares de A. P. Farias** — CRM-GO 25705, RQE 20282 — catarata, retina e vítreo
+- **Dr. Carlos Antonio Rosa Filho** — CRM-GO 23555, RQE 19770 — catarata, retina e vítreo
+- **Dra. Izabela Aguiar de Faria** — CRM-GO 23827, RQE 18446 — retina e vítreo, uveítes e catarata
+- **Dra. Nathalia Cruvinel M. Carneiro** — CRM-GO 20921, RQE 16738 — catarata, retina e vítreo
+- **Dra. Suzane Cristina de Lima Filgueira** — CRM-GO 29842, RQE 19926 — retina clínica e cirúrgica, catarata
+- **Dra. Anne Moura Almeida** — médica, CRM-GO 30735
+- **Dra. Luanna Lemos Arruda** — CRM-GO 26599, RQE 19693 — catarata, glaucoma e plástica ocular
 
-## Região Atendida
+## Localização, estacionamento e região atendida
 
+- A clínica fica na Rua 08, no Setor Central, região com boa oferta de estacionamentos nas proximidades. A equipe orienta sobre como chegar pelo WhatsApp.
 - **Bairros de Goiânia:** Setor Central, Setor Oeste, Setor Coimbra, Campinas e Setor Fama.
-- **Municípios de Goiás atendidos:** Goiânia, Trindade, Guapó, Inhumas, Goianira, Nerópolis, Hidrolândia e Abadia de Goiás.
+- **Cidades da região:** Trindade, Guapó, Inhumas, Goianira, Nerópolis, Hidrolândia e Abadia de Goiás.
 
-## Perguntas Frequentes (FAQ)
+## Perguntas frequentes
 
 ### Como faço para agendar uma consulta?
 Pelo WhatsApp ou pelo telefone (62) 93618-0791. A equipe informa os horários disponíveis e o profissional indicado para o seu caso.
