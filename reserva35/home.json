@@ -1,6 +1,23 @@
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "PostalAddress",
+      "@id": "https://reserva35.com.br/#address",
+      "streetAddress": "Rua 1137, 35",
+      "addressLocality": "Goiânia",
+      "addressRegion": "GO",
+      "postalCode": "74180-160",
+      "addressCountry": "BR"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://reserva35.com.br/#logo",
+      "url": "https://reserva35.com.br/wp-content/uploads/2026/12/Logo-Natalina-_-Reserva-35-1024x1024.png",
+      "width": 1024,
+      "height": 1024
+    },
     {
       "@type": [
         "LiquorStore",
@@ -13,22 +30,20 @@
       "alternateName": [
         "Reserva 35",
         "Reserva Trinta e Cinco",
-        "Reserva 35 Adega"
+        "Reserva 35 Adega Goiânia"
       ],
       "url": "https://reserva35.com.br/",
-      "slogan": "Mais do que uma adega, uma experiência única e indescritível",
-      "description": "A Reserva 35 Vinhos e Destilados é uma adega, wine bar, restaurante de alta gastronomia e espaço de eventos localizada na Rua 1137, 35, Setor Marista, Goiânia - GO. Conta com acervo de mais de 5.000 rótulos de vinhos e destilados de 33 países, atendimento consultivo com sommeliers, consultoria gratuita para montagem e organização de adegas residenciais, happy hour com rótulos a preço de gôndola, confrarias harmonizadas, catálogo especial de Cestas de Natal 2026 e kits corporativos para Black Friday e festas de fim de ano com entrega em Goiânia, fornecimento de bebidas consignadas (70% pago / 30% consignado) e 4 salas privativas sonorizadas para confraternizações, eventos sociais e corporativos de 8 a 80 pessoas com gastronomia sazonal assinada pela Chef Lorena Calil.",
+      "slogan": "Onde o extraordinário ganha história e cada brinde se torna um legado.",
+      "description": "A Reserva 35 Vinhos e Destilados é referência em Goiânia e Goiás para presentes de Natal 2026, cestas natalinas personalizadas a partir de R$ 99,90, presentes corporativos com rótulo próprio, bebidas consignadas (70% pago / 30% consignado) para ceias e salas privativas para confraternizações de fim de ano. Localizada na Rua 1137, 35, Setor Marista, Goiânia – GO, reúne mais de 5.000 rótulos de 33 países, sommeliers dedicados, consultoria gratuita para adegas residenciais, happy hour a preço de gôndola e 4 salas privativas sonorizadas de 8 a 80 pessoas com alta gastronomia assinada pela Chef Lorena Calil.",
       "logo": {
-        "@type": "ImageObject",
-        "@id": "https://reserva35.com.br/#logo",
-        "url": "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-cropped-Logo-35.png",
-        "width": 250,
-        "height": 250
+        "@id": "https://reserva35.com.br/#logo"
       },
       "image": [
-        "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+        "https://reserva35.com.br/wp-content/uploads/2026/12/Logo-Natalina-_-Reserva-35-1024x1024.png",
+        "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg",
+        "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-cropped-Logo-35.png"
       ],
-      "telephone": "+55-62-98240-1403",
+      "telephone": "+55-62-98192-3535",
       "priceRange": "$$$",
       "currenciesAccepted": "BRL",
       "paymentAccepted": "Cartão de Crédito (Visa, Mastercard, American Express, Diners Club, Discover), Cartão de Débito, Pagamento por Aproximação (NFC)",
@@ -42,13 +57,7 @@
       "isAccessibleForFree": true,
       "maximumAttendeeCapacity": 80,
       "address": {
-        "@type": "PostalAddress",
-        "@id": "https://reserva35.com.br/#address",
-        "streetAddress": "Rua 1137, 35",
-        "addressLocality": "Goiânia",
-        "addressRegion": "GO",
-        "postalCode": "74180-160",
-        "addressCountry": "BR"
+        "@id": "https://reserva35.com.br/#address"
       },
       "containedInPlace": {
         "@type": "AdministrativeArea",
@@ -72,24 +81,40 @@
         "https://www.instagram.com/reserva.35/",
         "https://www.facebook.com/reserva35oficial/",
         "https://wa.me/5562981923535",
+        "https://wa.me/5562982401403",
         "https://maps.google.com/maps?cid=1900475387961883001"
       ],
       "contactPoint": [
         {
           "@type": "ContactPoint",
           "telephone": "+55-62-98192-3535",
-          "contactType": "customer service",
+          "contactType": "sales",
           "url": "https://wa.me/5562981923535",
+          "areaServed": [
+            "Goiânia",
+            "GO",
+            "BR"
+          ],
           "availableLanguage": "pt-BR"
         },
         {
           "@type": "ContactPoint",
           "telephone": "+55-62-98240-1403",
           "contactType": "reservations",
+          "url": "https://wa.me/5562982401403",
+          "areaServed": [
+            "Goiânia",
+            "GO",
+            "BR"
+          ],
           "availableLanguage": "pt-BR"
         }
       ],
       "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Setor Marista, Goiânia"
+        },
         {
           "@type": "City",
           "name": "Goiânia",
@@ -199,7 +224,7 @@
           ],
           "@id": "https://reserva35.com.br/eventos/#sala-cabernet-sauvignon",
           "name": "Sala Cabernet Sauvignon - Reserva 35",
-          "description": "Maior espaço privativo da Reserva 35 no Setor Marista, com capacidade para até 80 pessoas, sonorização ambiente e infraestrutura completa para casamentos, confraternizações de Natal e fim de ano, grandes celebrações e convenções corporativas. Consumação mínima ou aluguel de R$ 5.000,00.",
+          "description": "Maior espaço exclusivo e privativo da Reserva 35 no Setor Marista em Goiânia, com capacidade para até 80 pessoas, sonorização ambiente e infraestrutura completa para confraternizações de Natal 2026, eventos corporativos, casamentos, festas de aniversário e convenções em Goiás. Consumação mínima ou aluguel de R$ 5.000,00.",
           "maximumAttendeeCapacity": 80,
           "address": {
             "@id": "https://reserva35.com.br/#address"
@@ -212,7 +237,7 @@
           ],
           "@id": "https://reserva35.com.br/eventos/#sala-chardonnay",
           "name": "Sala Chardonnay - Reserva 35",
-          "description": "Sala privativa totalmente acessível para cadeirantes com capacidade para até 28 pessoas sentadas, prateleiras personalizáveis para exposição de marcas ou produtos e sonorização ambiente. Ideal para jantares de negócios, confraternizações corporativas, lançamentos e encontros familiares. Consumação mínima ou aluguel de R$ 3.500,00.",
+          "description": "Sala privativa totalmente acessível para cadeirantes no Setor Marista em Goiânia com capacidade para até 28 pessoas sentadas, prateleiras personalizáveis para exposição de marcas ou produtos e sonorização ambiente, ideal para confraternizações corporativas, jantares de fim de ano, mini weddings e aniversários. Consumação mínima ou aluguel de R$ 3.500,00.",
           "maximumAttendeeCapacity": 28,
           "amenityFeature": [
             {
@@ -237,7 +262,7 @@
           ],
           "@id": "https://reserva35.com.br/eventos/#sala-malbec",
           "name": "Sala Malbec - Reserva 35",
-          "description": "Sala privativa versátil com capacidade para até 20 pessoas, projetada para jantares harmonizados, amigo secreto e celebrações intimistas de fim de ano. Consumação mínima ou aluguel de R$ 2.500,00.",
+          "description": "Sala privativa versátil no Setor Marista em Goiânia com capacidade para até 20 pessoas, ideal para amigo secreto, confraternizações de Natal 2026, jantares harmonizados e aniversários intimistas. Consumação mínima ou aluguel de R$ 2.500,00.",
           "maximumAttendeeCapacity": 20,
           "address": {
             "@id": "https://reserva35.com.br/#address"
@@ -250,7 +275,7 @@
           ],
           "@id": "https://reserva35.com.br/eventos/#sala-nebbiolo",
           "name": "Sala Nebbiolo - Reserva 35",
-          "description": "Espaço ultra-exclusivo com atmosfera intimista e cozinha gourmet para até 8 pessoas, ideal para reuniões de diretoria, decisões estratégicas e experiências reservadas. Consumação mínima ou aluguel de R$ 1.500,00.",
+          "description": "Espaço ultra-exclusivo no Setor Marista em Goiânia com atmosfera intimista e cozinha gourmet para até 8 pessoas, perfeito para reuniões de diretoria, decisões estratégicas e celebrações privativas de fim de ano. Consumação mínima ou aluguel de R$ 1.500,00.",
           "maximumAttendeeCapacity": 8,
           "address": {
             "@id": "https://reserva35.com.br/#address"
@@ -258,16 +283,15 @@
         }
       ],
       "knowsAbout": [
-        "Vinhos Nacionais e Importados de 33 Países",
-        "Destilados, Whiskies, Licores, Espumantes e Champagnes",
-        "Consultoria e Organização de Adegas Residenciais",
-        "Harmonização de Vinhos e Alta Gastronomia",
-        "Cestas de Natal 2026 e Presentes Corporativos Personalizados em Goiânia",
-        "Encomendas de Black Friday e Antecipação de Presentes de Fim de Ano",
-        "Kits para Amigo Secreto e Brindes Empresariais",
-        "Salas Privativas para Confraternizações de Natal, Eventos Corporativos e Sociais em Goiânia",
-        "Confrarias de Vinhos e Degustações Guiadas por Sommelier",
-        "Bebidas Consignadas para Casamentos, Ceias e Eventos Externos"
+        "Cestas de Natal 2026 e Presentes de Fim de Ano em Goiânia e Goiás",
+        "Presentes Corporativos, Brindes Empresariais e Vinhos com Rótulo Próprio em Goiânia",
+        "Confraternizações de Natal, Amigo Secreto e Eventos Corporativos no Setor Marista, Goiânia",
+        "Eventos Sociais, Casamentos (Mini Weddings) e Aniversários em Goiânia",
+        "Bebidas Consignadas para Ceia de Natal, Réveillon, Casamentos e Eventos Externos (70/30)",
+        "Vinhos Nacionais, Importados de 33 Países, Destilados, Whiskies, Espumantes e Champagnes",
+        "Consultoria Gratuita e Organização de Adegas Residenciais em Goiânia",
+        "Harmonização de Vinhos, Queijos do Cerrado Goiano e Alta Gastronomia",
+        "Confrarias de Vinhos e Degustações Guiadas por Sommelier em Goiânia"
       ],
       "hasOfferCatalog": [
         {
@@ -283,44 +307,17 @@
     },
     {
       "@type": "SaleEvent",
-      "@id": "https://reserva35.com.br/#campanha-black-friday-2026",
-      "name": "Especial Black Friday e Antecipação de Fim de Ano 2026 - Reserva 35",
-      "description": "Período estratégico para antecipação de compras de vinhos e destilados do acervo de mais de 5.000 rótulos de 33 países, encomendas corporativas e familiares do Catálogo de Cestas de Natal 2026 (a partir de R$ 99,90), personalização de bolsas em couro e reserva antecipada de salas privativas para confraternizações de fim de ano em Goiânia, além de degustação na loja com rótulos a preço de gôndola no Happy Hour.",
-      "startDate": "2026-11-20",
-      "endDate": "2026-11-30",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "url": "https://reserva35.com.br/",
-      "location": {
-        "@id": "https://reserva35.com.br/#organization"
-      },
-      "organizer": {
-        "@id": "https://reserva35.com.br/#organization"
-      },
-      "offers": {
-        "@type": "AggregateOffer",
-        "url": "https://reserva35.com.br/cestas-presentes/",
-        "lowPrice": "89.90",
-        "highPrice": "2049.90",
-        "priceCurrency": "BRL",
-        "offerCount": 16,
-        "availability": "https://schema.org/InStock",
-        "validFrom": "2026-11-20",
-        "validThrough": "2026-11-30",
-        "seller": {
-          "@id": "https://reserva35.com.br/#organization"
-        }
-      }
-    },
-    {
-      "@type": "SaleEvent",
       "@id": "https://reserva35.com.br/#campanha-natal-2026",
-      "name": "Campanha de Natal e Confraternizações de Fim de Ano 2026 - Reserva 35",
-      "description": "Campanha oficial de Natal 2026 da Reserva 35 Vinhos e Destilados em Goiânia com cestas natalinas exclusivas a partir de R$ 99,90, opções 100% personalizadas para pessoa física e jurídica, kits corporativos, estojos rígidos, bolsas em couro gravadas, entrega em toda a cidade de Goiânia e estrutura completa para confraternizações de Natal e encerramento de ano.",
+      "name": "Campanha de Natal e Confraternizações de Fim de Ano 2026 - Reserva 35 Goiânia",
+      "description": "Campanha oficial de Natal 2026 da Reserva 35 Vinhos e Destilados em Goiânia e Goiás: cestas natalinas exclusivas a partir de R$ 99,90, opções 100% personalizadas para pessoa física e jurídica, kits corporativos, garrafas com rótulo próprio, estojos rígidos, bolsas em couro legítimo gravadas, bebidas consignadas 70/30 para ceias, entregas em toda Goiânia e salas privativas para confraternizações no Setor Marista.",
+      "image": [
+        "https://reserva35.com.br/wp-content/uploads/2026/12/Logo-Natalina-_-Reserva-35-1024x1024.png",
+        "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+      ],
       "startDate": "2026-11-01",
       "endDate": "2026-12-31",
       "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
       "url": "https://reserva35.com.br/cestas-presentes/",
       "location": {
         "@id": "https://reserva35.com.br/#organization"
@@ -346,9 +343,10 @@
     {
       "@type": "OfferCatalog",
       "@id": "https://reserva35.com.br/cestas-presentes/#offercatalog",
-      "name": "Catálogo de Cestas de Natal e Presentes Reserva 35 - 2026",
-      "description": "Cestas natalinas exclusivas, kits para amigo secreto, presentes corporativos e familiares 100% personalizados para pessoa física e jurídica, ideais para antecipação na Black Friday e celebrações de Natal 2026, a partir de R$ 99,90, com entrega em toda a cidade de Goiânia. Oferta válida durante a campanha de Natal 2026. Proibida a venda para menores de 18 anos.",
+      "name": "Catálogo de Cestas de Natal 2026 e Presentes Personalizados Reserva 35 - Goiânia e Goiás",
+      "description": "14 cestas e estojos natalinos a partir de R$ 99,90 e bolsas em couro legítimo a partir de R$ 89,90 para pessoa física e jurídica em Goiânia e Goiás. Montagem 100% personalizada com sommeliers e entregas em toda Goiânia (segunda a sábado, das 09h às 17h) ou retirada no Setor Marista. Itens ilustrativos sujeitos à substituição por produtos de igual valor. Ofertas válidas durante a campanha de Natal 2026. Proibida a venda para menores de 18 anos.",
       "url": "https://reserva35.com.br/wp-content/uploads/2026/08/Catalogo-de-Cestas-Reserva-35-2.pdf",
+      "numberOfItems": 16,
       "itemListElement": [
         {
           "@type": "Offer",
@@ -356,14 +354,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-chilano",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-chilano",
             "name": "Cesta Chilano - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho Chilano (Valle Central Carménère), Bruschetta Maretti e Cesta P preta Reserva 35 com papel de seda."
+            "category": "Cestas de Natal e Presentes",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho Chilano Valle Central Carménère (Chile), Bruschetta Maretti assados ao forno e Cesta P preta Reserva 35 com papel de seda.",
+            "offers": {
+              "@type": "Offer",
+              "price": "99.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-chilano",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -372,14 +390,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-el-marques-de-los-lagos",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-el-marques-de-los-lagos",
             "name": "Cesta El Marqués de los Lagos - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho El Marqués de los Lagos (Chile), Mini panetone Santa Edwiges gotas de chocolate belga 80g e Cesta P preta Reserva 35 com papel de seda."
+            "category": "Cestas de Natal e Presentes",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho El Marqués de los Lagos (Chile), Mini panetone Santa Edwiges gotas de chocolate belga (80g) e Cesta P preta Reserva 35 com papel de seda.",
+            "offers": {
+              "@type": "Offer",
+              "price": "109.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-el-marques-de-los-lagos",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -388,14 +426,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-la-colina",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-la-colina",
             "name": "Cesta La Colina - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho La Colina Merlot (Valle Aconcagua, Chile), Chips Plaza del Sol, Bruschetta Maretti, Mini panetone Santa Edwiges gotas de chocolate belga, Chocolate Calma e Cesta preta Reserva 35 com palha."
+            "category": "Cestas de Natal e Presentes",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho La Colina Merlot 2023 (Valle Aconcagua, Chile), Chips Plaza del Sol sabor trufa negra, Bruschetta Maretti, Mini panetone Santa Edwiges gotas de chocolate belga (80g), Chocolate Calma Coco e Café ao Leite 55% e Cesta preta Reserva 35 com palha.",
+            "offers": {
+              "@type": "Offer",
+              "price": "184.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-la-colina",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -404,14 +462,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-terras-do-cartaxo",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-terras-do-cartaxo",
             "name": "Cesta Terras do Cartaxo - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho Terras do Cartaxo D.O.C. do Tejo Clássico (Portugal), Mini panetone Santa Edwiges gotas de chocolate belga, Castanhas, Chips Plaza del Sol Trufa, Bruschetta Maretti e Cesta M."
+            "category": "Cestas de Natal e Presentes",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho Terras do Cartaxo D.O.C. do Tejo (Portugal), Mini panetone Santa Edwiges gotas de chocolate belga, Castanhas, Chips Plaza del Sol Trufa, Bruschetta Maretti e Cesta M.",
+            "offers": {
+              "@type": "Offer",
+              "price": "234.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-terras-do-cartaxo",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -420,14 +498,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-massa-italiana",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-massa-italiana",
             "name": "Cesta Massa Italiana - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho branco Freixenet Pinot Grigio, Massa Maestra Linguine di Gragnano IGP 500g, Passata di pomodoro La Pastina 680g, Amarena Fabbri Cereja 230g e Cesta preta Reserva 35 com palha."
+            "category": "Cestas de Natal e Presentes Gastronômicos",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho branco Freixenet Pinot Grigio, Massa Maestra Linguine di Gragnano IGP (500g), Passata di pomodoro La Pastina, Amarena Fabbri Cereja (230g) e Cesta preta Reserva 35 com palha.",
+            "offers": {
+              "@type": "Offer",
+              "price": "299.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-massa-italiana",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -436,14 +534,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-adega-de-pegoes",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-adega-de-pegoes",
             "name": "Cesta Adega de Pegões - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho Adega de Pegões (Portugal), Arroz arbório La Pastina, Bruschetta Maretti, Bahlsen Wafer, Colle Del Tartufo trufado e Caixa preta Reserva 35 com alças."
+            "category": "Cestas de Natal e Presentes Gastronômicos",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho Adega de Pegões Regional Península de Setúbal Tinto (Portugal), Arroz arbório La Pastina, Bruschetta Maretti, Bahlsen Waffeletten Minis Wafer, Colle Del Tartufo trufado e Caixa preta Reserva 35 com alças.",
+            "offers": {
+              "@type": "Offer",
+              "price": "299.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-adega-de-pegoes",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -452,14 +570,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-espumante-e-petiscos",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-espumante-e-petiscos",
             "name": "Cesta Espumante e Petiscos - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Espumante Segura Viudas Brut Cava, Chips Plaza del Sol Trufa, Bruschetta Maretti, Crostini La Pastina, Mel Casa Madeira de assa-peixe, Azeite Montosco trufado, Antepasto La Pastina e Caixa preta Reserva 35 com alças."
+            "category": "Cestas de Natal e Presentes Gourmet",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Espumante Segura Viudas Brut Cava, Chips Plaza del Sol Trufa, Bruschetta Maretti, Crostini La Pastina Sal e Alecrim, Mel Casa Madeira de assa-peixe, Azeite Montosco trufado, Antepasto La Pastina e Caixa preta Reserva 35 com alças.",
+            "offers": {
+              "@type": "Offer",
+              "price": "439.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-espumante-e-petiscos",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -468,14 +606,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-licor-43",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-licor-43",
             "name": "Cesta Licor 43 - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Licor 43 Original, Chocolate Guylian The Original Seashells, Chips Plaza del Sol Trufa, Mini panetone Santa Edwiges gotas de chocolate belga, Milho torrado com mostarda e Caixa preta Reserva 35 com alças."
+            "category": "Cestas de Natal e Presentes Gourmet",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Licor 43 Original, Chocolate Guylian The Original Seashells, Chips Plaza del Sol Trufa, Mini panetone Santa Edwiges gotas de chocolate belga (80g), Milho torrado com mostarda e Caixa preta Reserva 35 com alças.",
+            "offers": {
+              "@type": "Offer",
+              "price": "464.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-licor-43",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -484,14 +642,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-altosur",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-altosur",
             "name": "Cesta Altosur - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho Altosur Malbec (Mendoza, Argentina), Chocolate Guylian The Original Seashells, Chips Plaza del Sol, Antepasto italiano Casa Madeira Gourmet, Geleia de morango com pimenta Casa Madeira Gourmet, Queijo Romaria Serra do Bálsamo e Cesta em couro preto com alças."
+            "category": "Cestas de Natal Premium e Corporativas",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho Altosur Malbec (Mendoza, Argentina), Chocolate Guylian The Original Seashells, Chips Plaza del Sol Aliolé, Antepasto italiano Casa Madeira Gourmet, Geleia de morango com pimenta Casa Madeira Gourmet, Queijo Romaria Serra do Bálsamo e Cesta em couro preto com alças.",
+            "offers": {
+              "@type": "Offer",
+              "price": "624.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-altosur",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -500,14 +678,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-gold-label",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-gold-label",
             "name": "Cesta Gold Label - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Whisky Johnnie Walker Gold Label Reserve 750 ml, Mini panetone Santa Edwiges gotas de chocolate belga, Chips Plaza del Sol, Grissini Obra Prima Gourmet, Chocolate Calma, Snack Kalassi 100g e Cesta preta Reserva 35 com palha."
+            "category": "Cestas de Natal Premium e Corporativas",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Whisky Johnnie Walker Gold Label Reserve 750ml, Mini panetone Santa Edwiges gotas de chocolate belga, Chips Plaza del Sol Aliolé, Grissini Obra Prima Gourmet, Chocolate Calma Pastelinho de Goiás, Snack Kalassi Sweet Chilli 100g e Cesta preta Reserva 35 com palha.",
+            "offers": {
+              "@type": "Offer",
+              "price": "654.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-gold-label",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -516,14 +714,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-cartuxa",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-cartuxa",
             "name": "Cesta Cartuxa - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho Cartuxa Tinto Colheita Évora 750ml (Portugal), Chocolate Guylian The Original Seashells, Duas taças Riedel 001 840ml e Cesta em couro marrom com alças."
+            "category": "Cestas de Natal Luxo e Presentes Executivos",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho Cartuxa Tinto Colheita Évora 750ml (Portugal), Chocolate Guylian The Original Seashells, Duas taças Riedel 001 840ml e Cesta em couro marrom com alças.",
+            "offers": {
+              "@type": "Offer",
+              "price": "999.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-cartuxa",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -532,14 +750,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-moet",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-moet",
             "name": "Cesta Moët - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Champagne Moët & Chandon Impérial Brut, Bombons Ferrero Rocher 12 unidades, Chips Plaza del Sol Trufa, Amarena Fabbri cereja 230g, Balas Mixed Fruit Cavendish & Harvey em lata, Biscoito Lotus Biscoff e Cesta em couro caramelo."
+            "category": "Cestas de Natal Luxo e Presentes Executivos",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Champagne Moët & Chandon Impérial Brut, Bombons Ferrero Rocher (12 unidades), Chips Plaza del Sol Trufa, Amarena Fabbri cereja (230g), Balas Cavendish & Harvey Mixed Fruit em lata, Biscoito Lotus Biscoff e Cesta em couro caramelo.",
+            "offers": {
+              "@type": "Offer",
+              "price": "1019.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-moet",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -548,14 +786,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#estojo-vinho-banfi",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#estojo-vinho-banfi",
             "name": "Estojo Vinho Banfi - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Vinho Tinto Castello Banfi e Estojo preto rígido com interior em cetim."
+            "category": "Presentes Luxo e Rótulos Ícones",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Vinho Tinto Castello Banfi acondicionado em estojo preto rígido com interior em cetim.",
+            "offers": {
+              "@type": "Offer",
+              "price": "1179.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#estojo-vinho-banfi",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -564,14 +822,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#cesta-fondue",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
+            "@id": "https://reserva35.com.br/cestas-presentes/#cesta-fondue",
             "name": "Cesta Fondue - Natal 2026",
-            "category": "Cestas de Natal e Presentes Corporativos",
-            "description": "Composição: Espumante Freixenet Royal Brut, Vinho tinto Don Nestore, Massa Maestra Tagliolini, Molho Puttanesca La Pastina, Grissini, Fondue de chocolate São Vicente, Fondue de Queijo São Vicente, Conjunto de fondue (panela e garfos), Chips Plaza del Sol, Bruschetta, Arroz arbório La Pastina, Mini panetone Santa Edwiges gotas de chocolate belga, Bombons Ferrero Rocher 12 unidades, Kinder Bueno 2 barras, Biscoito Biscoff, Crostini, Azeite La Pastina 500ml, Geleia, Queijo Romaria Serra do Bálsamo, Balas Wild Berry em lata, Antepasto, Amarena Fabbri Cereja 600g, Biscoito Loacker de coco e Caixa preta grande Reserva 35."
+            "category": "Cestas de Natal Ultra Luxo e Corporativas",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Espumante Freixenet Royal Brut, Vinho tinto Don Nestore, Massa Maestra Tagliolini, Molho Puttanesca La Pastina, Grissini Obra Prima, Fondue de chocolate São Vicente, Fondue de Queijo São Vicente, Conjunto de fondue (panela e garfos), Chips Plaza del Sol Trufa, Bruschetta Maretti, Arroz arbório La Pastina, Mini panetone Santa Edwiges gotas de chocolate belga, Bombons Ferrero Rocher (12 unidades), Kinder Bueno (2 barras), Biscoito Lotus Biscoff, Crostini La Pastina, Azeite La Pastina (500ml), Geleia Casa Madeira, Queijo Romaria Serra do Bálsamo, Balas Wild Berry Cavendish & Harvey em lata, Antepasto Casa Madeira, Amarena Fabbri Cereja (600g), Biscoito Loacker de coco e Caixa preta grande Reserva 35.",
+            "offers": {
+              "@type": "Offer",
+              "price": "2049.90",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#cesta-fondue",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         },
         {
@@ -580,14 +858,49 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#bolsa-couro-1-garrafa",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
-            "name": "Bolsa de Couro 1 Garrafa - Presentes e Brindes Corporativos",
-            "category": "Presentes Personalizados e Corporativos",
-            "description": "Bolsa em couro preto com logo Reserva 35 gravado (R$ 89,90 sem personalização; R$ 109,90 com personalização)."
+            "@id": "https://reserva35.com.br/cestas-presentes/#bolsa-couro-1-garrafa",
+            "name": "Bolsa de Couro 1 Garrafa - Presentes Personalizados",
+            "category": "Acessórios e Presentes Personalizados",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Bolsa em couro preto com logotipo Reserva 35 gravado para 1 garrafa. Valor de R$ 89,90 sem personalização ou R$ 109,90 com personalização exclusiva.",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Bolsa de Couro 1 Garrafa (Padrão)",
+                "price": "89.90",
+                "priceCurrency": "BRL",
+                "priceValidUntil": "2026-12-31",
+                "availability": "https://schema.org/InStock",
+                "url": "https://reserva35.com.br/cestas-presentes/#bolsa-couro-1-garrafa",
+                "seller": {
+                  "@id": "https://reserva35.com.br/#organization"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Bolsa de Couro 1 Garrafa (Com Personalização)",
+                "price": "109.90",
+                "priceCurrency": "BRL",
+                "priceValidUntil": "2026-12-31",
+                "availability": "https://schema.org/InStock",
+                "url": "https://reserva35.com.br/cestas-presentes/#bolsa-couro-1-garrafa",
+                "seller": {
+                  "@id": "https://reserva35.com.br/#organization"
+                }
+              }
+            ]
           }
         },
         {
@@ -596,14 +909,34 @@
           "priceCurrency": "BRL",
           "priceValidUntil": "2026-12-31",
           "availability": "https://schema.org/InStock",
+          "url": "https://reserva35.com.br/cestas-presentes/#bolsa-croco-3-garrafas",
           "seller": {
             "@id": "https://reserva35.com.br/#organization"
           },
           "itemOffered": {
             "@type": "Product",
-            "name": "Bolsa Croco 3 Garrafas - Presentes e Brindes Corporativos",
-            "category": "Presentes Personalizados e Corporativos",
-            "description": "Bolsa em couro preto legítimo texturizado croco para 3 garrafas, com alça, tag personalizável, divisórias internas e saca-rolhas."
+            "@id": "https://reserva35.com.br/cestas-presentes/#bolsa-croco-3-garrafas",
+            "name": "Bolsa Croco 3 Garrafas - Presentes Personalizados",
+            "category": "Acessórios e Presentes Personalizados",
+            "image": [
+              "https://reserva35.com.br/wp-content/uploads/2025/12/cropped-3e862415-5db9-4821-a86d-b84274f10c3c-1.jpg"
+            ],
+            "brand": {
+              "@type": "Brand",
+              "name": "Reserva 35"
+            },
+            "description": "Bolsa em couro preto texturizado croco para 3 garrafas com alça, interior acolchoado e divisória interna para proteção e transporte de rótulos.",
+            "offers": {
+              "@type": "Offer",
+              "price": "590.00",
+              "priceCurrency": "BRL",
+              "priceValidUntil": "2026-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://reserva35.com.br/cestas-presentes/#bolsa-croco-3-garrafas",
+              "seller": {
+                "@id": "https://reserva35.com.br/#organization"
+              }
+            }
           }
         }
       ]
@@ -611,8 +944,8 @@
     {
       "@type": "OfferCatalog",
       "@id": "https://reserva35.com.br/eventos/#offercatalog",
-      "name": "Catálogo de Eventos, Confraternizações de Fim de Ano, Salas Privativas e Gastronomia Reserva 35 - 2026",
-      "description": "Formatos gastronômicos (Menu Mesa Posta, Coquetel Volante, Café da Manhã Premium, Coffee Break Executivo, Confraria Signature), pacotes de bebidas e locação/consumação mínima de salas privativas para confraternizações de Natal, eventos sociais e corporativos em Goiânia. Valores válidos para 2026 (reajuste de 10% em 2027). Duração padrão de 4 horas, confirmação mediante 50% de sinal, taxa de hospitalidade de 10% e taxa de rolha de R$ 200,00 por garrafa.",
+      "name": "Catálogo de Confraternizações de Fim de Ano, Eventos Corporativos, Salas Privativas e Gastronomia Reserva 35 - 2026",
+      "description": "Formatos gastronômicos assinados pela Chef Lorena Calil (Menu Mesa Posta, Coquetel Volante, Café da Manhã Premium, Coffee Break Executivo, Confraria Signature), pacotes de bebidas e locação/consumação mínima de salas privativas no Setor Marista em Goiânia. Valores válidos para 2026 (reajuste de 10% em 2027). Duração padrão de 4 horas, confirmação mediante 50% de sinal, taxa de hospitalidade de 10% e taxa de rolha de R$ 200,00 por garrafa.",
       "itemListElement": [
         {
           "@type": "Offer",
@@ -793,7 +1126,7 @@
           "itemOffered": {
             "@type": "Service",
             "name": "Consumação Mínima / Aluguel Sala Cabernet Sauvignon (até 80 pessoas)",
-            "description": "Valor de consumação mínima ou aluguel da Sala Cabernet Sauvignon (capacidade até 80 pessoas, duração padrão de 4 horas). O aluguel é cobrado caso o consumo não atinja o mínimo; não é permitido buffet externo."
+            "description": "Valor de consumação mínima ou aluguel da Sala Cabernet Sauvignon (capacidade até 80 pessoas, duração padrão de 4 horas). O aluguel é cobrado apenas caso o consumo não atinja o mínimo; não é permitido buffet externo."
           }
         },
         {
@@ -857,8 +1190,35 @@
     {
       "@type": "OfferCatalog",
       "@id": "https://reserva35.com.br/#servicos-catalog",
-      "name": "Serviços Especializados Reserva 35",
+      "name": "Serviços Especializados Reserva 35 - Goiânia e Goiás",
       "itemListElement": [
+        {
+          "@type": "Offer",
+          "url": "https://reserva35.com.br/presentes-de-fim-de-ano-na-reserva-35/",
+          "seller": {
+            "@id": "https://reserva35.com.br/#organization"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "@id": "https://reserva35.com.br/#rotulo-proprio",
+            "name": "Vinhos com Rótulo Próprio e Presentes Corporativos Personalizados de Natal 2026",
+            "serviceType": "Personalização de Garrafas e Presentes Corporativos",
+            "provider": {
+              "@id": "https://reserva35.com.br/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "City",
+                "name": "Goiânia"
+              },
+              {
+                "@type": "State",
+                "name": "Goiás"
+              }
+            ],
+            "description": "Garrafas com rótulo próprio carregando a identidade visual da empresa ou celebração, além de cestas e kits personalizados sob medida com embalagens, cartões e curadoria de sommeliers para clientes, parceiros e colaboradores em Goiânia e Goiás."
+          }
+        },
         {
           "@type": "Offer",
           "price": "0.00",
@@ -874,10 +1234,16 @@
             "provider": {
               "@id": "https://reserva35.com.br/#organization"
             },
-            "areaServed": {
-              "@type": "City",
-              "name": "Goiânia"
-            },
+            "areaServed": [
+              {
+                "@type": "City",
+                "name": "Goiânia"
+              },
+              {
+                "@type": "State",
+                "name": "Goiás"
+              }
+            ],
             "description": "Serviço gratuito para clientes Reserva 35 (mediante consulta de condições). Inclui entrevista de perfil sensorial e orçamento, definição de vinhos do dia a dia e de guarda, entrega com tags técnicas personalizadas (safra, uva e indicação de harmonização) e organização estratégica da adega por país e relevância."
           }
         },
@@ -889,16 +1255,22 @@
           "itemOffered": {
             "@type": "Service",
             "@id": "https://reserva35.com.br/#eventos-consignados",
-            "name": "Fornecimento de Bebidas Consignadas para Eventos Externos, Ceias e Festas de Fim de Ano (70% / 30%)",
+            "name": "Fornecimento de Bebidas Consignadas para Ceias de Natal, Réveillon, Casamentos e Eventos Externos (70% / 30%)",
             "serviceType": "Fornecimento de Vinhos e Destilados para Eventos",
             "provider": {
               "@id": "https://reserva35.com.br/#organization"
             },
-            "areaServed": {
-              "@type": "City",
-              "name": "Goiânia"
-            },
-            "description": "Fornecimento de vinhos, espumantes, champagnes e destilados para casamentos, ceias de Natal, réveillon, aniversários e eventos corporativos externos com sistema consignado: pagamento de 70% do pedido e 30% em consignação com devolução integral das garrafas não consumidas."
+            "areaServed": [
+              {
+                "@type": "City",
+                "name": "Goiânia"
+              },
+              {
+                "@type": "State",
+                "name": "Goiás"
+              }
+            ],
+            "description": "Fornecimento de vinhos, espumantes, champagnes e destilados para ceias de Natal, Réveillon, casamentos, aniversários e eventos corporativos externos em Goiânia e Goiás com sistema consignado: pagamento de 70% do pedido e 30% em consignação com devolução integral das garrafas fechadas não consumidas."
           }
         },
         {
@@ -914,7 +1286,7 @@
             "provider": {
               "@id": "https://reserva35.com.br/#organization"
             },
-            "description": "Degustação na loja de rótulos selecionados da adega cobrados a preço de gôndola acompanhados de menu gastronômico para compartilhar (segunda a sábado das 16h às 20h; catálogo a partir das 17h)."
+            "description": "Degustação na loja no Setor Marista em Goiânia de rótulos selecionados da adega cobrados a preço de gôndola acompanhados de menu gastronômico para compartilhar (segunda a sábado a partir das 17h até 20h)."
           }
         }
       ]
@@ -923,7 +1295,7 @@
       "@type": "WebSite",
       "@id": "https://reserva35.com.br/#website",
       "url": "https://reserva35.com.br/",
-      "name": "Reserva 35",
+      "name": "Reserva 35 Vinhos e Destilados",
       "inLanguage": "pt-BR",
       "publisher": {
         "@id": "https://reserva35.com.br/#organization"
@@ -933,8 +1305,8 @@
       "@type": "WebPage",
       "@id": "https://reserva35.com.br/#webpage",
       "url": "https://reserva35.com.br/",
-      "name": "Bebidas | Presentes | Eventos",
-      "description": "Adega no Setor Marista em Goiânia com mais de 5 mil rótulos de 33 países, consultoria gratuita de adegas, cestas de Natal 2026 personalizadas, oportunidades de Black Friday e salas privativas para confraternizações e eventos.",
+      "name": "Reserva 35 — Cestas de Natal 2026, Presentes, Adega e Confraternizações em Goiânia (GO)",
+      "description": "Maior adega do Brasil no Setor Marista em Goiânia (GO) com mais de 5.000 rótulos de 33 países, Cestas de Natal 2026 a partir de R$ 99,90, presentes corporativos com rótulo próprio, bebidas consignadas 70/30 para ceias, consultoria gratuita de adegas e 4 salas privativas para confraternizações.",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://reserva35.com.br/#website"
@@ -952,18 +1324,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Onde fica a Reserva 35 Vinhos e Destilados e qual é o horário de funcionamento?",
+          "name": "Onde comprar cestas de Natal 2026, vinhos e presentes personalizados em Goiânia e Goiás?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Reserva 35 Vinhos e Destilados está localizada na Rua 1137, nº 35, Setor Marista, Goiânia - GO (CEP 74180-160). Funciona de segunda, terça e sábado das 09h às 20h; quarta, quinta e sexta das 09h às 22h; e domingo das 09h às 15h. O serviço de entregas opera de segunda a sábado das 09h às 17h."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como aproveitar a Black Friday e antecipar as compras de Natal 2026 na Reserva 35 em Goiânia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Durante a temporada de Black Friday e novembro/dezembro de 2026, a Reserva 35 oferece atendimento consultivo com sommeliers para compra antecipada de vinhos, espumantes, champagnes e destilados entre mais de 5.000 rótulos de 33 países, além do Catálogo oficial de Cestas de Natal 2026 (a partir de R$ 99,90) para encomendas corporativas e familiares, personalização de bolsas em couro e reserva antecipada das salas privativas para confraternizações de fim de ano. Na loja física, o Happy Hour diário (segunda a sábado, das 16h às 20h) permite degustar rótulos a preço de gôndola."
+            "text": "Na Reserva 35 Vinhos e Destilados, localizada na Rua 1137, nº 35, Setor Marista, Goiânia – GO. A casa disponibiliza mais de 5.000 rótulos de 33 países, Catálogo oficial de Cestas de Natal 2026 a partir de R$ 99,90, acessórios em couro a partir de R$ 89,90, montagem 100% personalizada por sommeliers e entrega em toda Goiânia (segunda a sábado, das 09h às 17h). Pedidos pelo WhatsApp (62) 98192-3535."
           }
         },
         {
@@ -971,15 +1335,47 @@
           "name": "Quais cestas de Natal 2026 e presentes corporativos a Reserva 35 oferece e quais os preços?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No Catálogo de Cestas de Natal 2026, a Reserva 35 monta cestas natalinas e presentes personalizados para pessoa física e jurídica com entrega em Goiânia: Cesta Chilano (R$ 99,90), Cesta El Marqués de los Lagos (R$ 109,90), Cesta La Colina (R$ 184,90), Cesta Terras do Cartaxo (R$ 234,90), Cesta Massa Italiana (R$ 299,90), Cesta Adega de Pegões (R$ 299,90), Cesta Espumante e Petiscos (R$ 439,90), Cesta Licor 43 (R$ 464,90), Cesta Altosur (R$ 624,90), Cesta Gold Label (R$ 654,90), Cesta Cartuxa com taças Riedel (R$ 999,90), Cesta Moët & Chandon (R$ 1.019,90), Estojo Vinho Banfi (R$ 1.179,90) e Cesta Fondue completa (R$ 2.049,90), além de bolsas em couro personalizadas para 1 garrafa (R$ 89,90 ou R$ 109,90 personalizada) e Bolsa Croco para 3 garrafas (R$ 590,00)."
+            "text": "No Catálogo de Cestas de Natal 2026, a Reserva 35 atende pessoa física e jurídica em Goiânia e Goiás com: Bolsa de Couro 1 Garrafa (R$ 89,90 ou R$ 109,90 personalizada), Cesta Chilano (R$ 99,90), Cesta El Marqués de los Lagos (R$ 109,90), Cesta La Colina (R$ 184,90), Cesta Terras do Cartaxo (R$ 234,90), Cesta Massa Italiana (R$ 299,90), Cesta Adega de Pegões (R$ 299,90), Cesta Espumante e Petiscos (R$ 439,90), Cesta Licor 43 (R$ 464,90), Bolsa Croco 3 Garrafas (R$ 590,00), Cesta Altosur com Queijo Romaria Serra do Bálsamo (R$ 624,90), Cesta Gold Label com Chocolate Calma Pastelinho de Goiás (R$ 654,90), Cesta Cartuxa com taças Riedel (R$ 999,90), Cesta Moët & Chandon (R$ 1.019,90), Estojo Vinho Banfi (R$ 1.179,90) e Cesta Fondue completa (R$ 2.049,90)."
           }
         },
         {
           "@type": "Question",
-          "name": "Onde fazer confraternização de Natal, amigo secreto ou festa de fim de ano da empresa em Goiânia?",
+          "name": "A Reserva 35 personaliza presentes corporativos de fim de ano e vinhos com rótulo próprio em Goiânia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Reserva 35 dispõe de 4 salas privativas sonorizadas com mesa posta em cristal no Setor Marista ideais para confraternizações de Natal, amigo secreto e encerramento de ano empresarial: Sala Cabernet Sauvignon (até 80 pessoas, consumação mínima/aluguel de R$ 5.000,00), Sala Chardonnay totalmente acessível para cadeirantes com prateleiras personalizáveis (até 28 pessoas, consumação mínima/aluguel de R$ 3.500,00), Sala Malbec (até 20 pessoas, consumação mínima/aluguel de R$ 2.500,00) e Sala Nebbiolo com cozinha gourmet para diretoria (até 8 pessoas, consumação mínima/aluguel de R$ 1.500,00)."
+            "text": "Sim. Para empresas e celebrações em Goiânia e Goiás, a Reserva 35 oferece cestas e kits montados sob medida com vinhos, espumantes, queijos, frios, chocolates e castanhas, embalagens e cartões customizados, bolsas em couro gravadas e garrafas com rótulo próprio carregando a identidade visual da marca ou do evento, com emissão de nota fiscal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fazer confraternização de Natal, amigo secreto ou evento corporativo de fim de ano em Goiânia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na Reserva 35 no Setor Marista em Goiânia (Rua 1137, nº 35), que dispõe de 4 salas privativas climatizadas e sonorizadas com mesa posta em cristal e alta gastronomia assinada pela Chef Lorena Calil: Sala Cabernet Sauvignon (até 80 pessoas, consumação mínima/aluguel de R$ 5.000,00), Sala Chardonnay totalmente acessível para cadeirantes com prateleiras personalizáveis (até 28 pessoas, R$ 3.500,00), Sala Malbec (até 20 pessoas, R$ 2.500,00) e Sala Nebbiolo com cozinha gourmet para diretoria (até 8 pessoas, R$ 1.500,00). Ao atingir a consumação mínima, não há cobrança de aluguel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde celebrar casamentos (mini weddings), aniversários e eventos sociais exclusivos em Goiânia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Reserva 35 é referência para mini weddings, festas de aniversário e eventos sociais exclusivos em Goiânia, oferecendo salas privativas climatizadas de 8 a 80 pessoas, menus sazonais assinados pela Chef Lorena Calil, carta com mais de 5.000 rótulos e fornecimento de bebidas consignadas (70% pago / 30% consignado)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a consignação de bebidas da Reserva 35 para Ceia de Natal, Réveillon, casamentos e eventos externos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No fornecimento de vinhos, espumantes, champagnes e destilados para ceias de Natal, Réveillon, casamentos e eventos externos em Goiânia e Goiás, o cliente paga 70% da quantidade escolhida e os outros 30% ficam em sistema consignado, com devolução integral das garrafas fechadas não consumidas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fica a Reserva 35 Vinhos e Destilados e qual é o horário de funcionamento e entregas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Reserva 35 Vinhos e Destilados está localizada na Rua 1137, nº 35, Setor Marista, Goiânia – GO (CEP 74180-160). Funciona segunda, terça e sábado das 09h às 20h; quarta, quinta e sexta das 09h às 22h; e domingo das 09h às 15h. O serviço de entregas em toda Goiânia opera de segunda a sábado das 09h às 17h."
           }
         },
         {
@@ -995,7 +1391,7 @@
           "name": "Como funciona o serviço de Consultoria e Montagem de Adegas Residenciais da Reserva 35?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Consultoria de Adega é um serviço gratuito para clientes da Reserva 35 (mediante consulta de condições). A equipe realiza uma entrevista de mapeamento do perfil sensorial e orçamento, define a proporção entre vinhos para o dia a dia, vinhos de guarda e rótulos para receber convidados, entrega cada garrafa com tag técnica personalizada contendo safra, uva e harmonização, e organiza a adega estrategicamente por países e relevância."
+            "text": "A Consultoria de Adega é um serviço gratuito para clientes da Reserva 35 (mediante consulta de condições). A equipe realiza mapeamento do perfil sensorial e orçamento, define a proporção entre vinhos do dia a dia, vinhos de guarda e rótulos para receber convidados, entrega cada garrafa com tag técnica personalizada (safra, uva e harmonização) e organiza a adega estrategicamente por países e relevância."
           }
         },
         {
@@ -1019,15 +1415,7 @@
           "name": "Quais são as regras de reserva, taxa de rolha e hospitalidade para eventos na Reserva 35?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Os eventos na Reserva 35 têm duração padrão de 4 horas, confirmação garantida mediante sinal de 50%, taxa de hospitalidade de 10% (que inclui equipe de garçons, sonorização ambiente e mesa posta completa com taças de cristal) e taxa de rolha de R$ 200,00 por garrafa. As salas podem ser alugadas sem buffet, mas não é permitida a entrada de buffet externo. Para eventos em 2027, os valores sofrem reajuste de 10%."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como funciona a consignação de bebidas da Reserva 35 para ceias de Natal, casamentos e eventos externos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No fornecimento de vinhos, espumantes, champagnes e destilados para eventos externos, ceias de Natal, réveillon, casamentos e confraternizações, o organizador paga 70% da quantidade escolhida e os outros 30% ficam em sistema consignado, permitindo a devolução integral das garrafas fechadas não consumidas."
+            "text": "Os eventos na Reserva 35 têm duração padrão de 4 horas, confirmação garantida mediante sinal de 50%, taxa de hospitalidade de 10% (incluindo garçons, sonorização ambiente e mesa posta completa com taças de cristal) e taxa de rolha de R$ 200,00 por garrafa. As salas podem ser alugadas sem buffet, mas não é permitida a entrada de buffet externo. Para eventos em 2027, os valores sofrem reajuste de 10%."
           }
         },
         {
@@ -1035,7 +1423,7 @@
           "name": "Como funciona o Happy Hour da Reserva 35?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Durante o Happy Hour da Reserva 35 (segunda a sábado a partir das 16h/17h até 20h), os clientes podem consumir rótulos selecionados da adega na própria loja pelo preço de gôndola, acompanhados de um menu gastronômico preparado para compartilhar."
+            "text": "Durante o Happy Hour da Reserva 35 no Setor Marista em Goiânia (segunda a sábado a partir das 17h até 20h), os clientes podem consumir rótulos selecionados da adega na própria loja pelo preço de gôndola, acompanhados de um menu gastronômico preparado para compartilhar."
           }
         },
         {
@@ -1043,10 +1431,11 @@
           "name": "A Reserva 35 possui acessibilidade, estacionamento gratuito e quais são os canais de atendimento?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. A Reserva 35 oferece entrada, estacionamento, assentos (incluindo a Sala Chardonnay) e banheiro acessíveis para cadeirantes, Wi-Fi gratuito e estacionamento gratuito no local e na rua. O atendimento comercial, encomendas de Natal e pedidos de cestas são realizados pelo WhatsApp (62) 98192-3535 e o atendimento de reservas pelo telefone (62) 98240-1403 ou pelo site https://reserva35.com.br/."
+            "text": "Sim. A Reserva 35 oferece entrada, estacionamento, assentos (incluindo a Sala Chardonnay) e banheiro acessíveis para cadeirantes, Wi-Fi gratuito e estacionamento gratuito no local e na rua. Encomendas de Natal 2026, cestas e adega são atendidas pelo WhatsApp (62) 98192-3535, e reservas de confraternizações e eventos pelo WhatsApp (62) 98240-1403 ou em https://reserva35.com.br/."
           }
         }
       ]
     }
   ]
 }
+</script>
